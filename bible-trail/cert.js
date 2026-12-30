@@ -1,4 +1,5 @@
 // 破關紀念證書：九章的「必去」站都蓋完就能領，全部地點都蓋完是金色版。
+// 敘利亞篇的必去站只在大馬士革一帶，遠的章沒有必去站、只算金色版（2026-12-30），所以「已完成幾章」只數有必去站的章。
 // 證書用 canvas 在手機上畫成圖片（不用網路、不用套件），名字不會傳到任何地方。
 // 要在 app.js 之前載入：這裡只定義函式，用到的 t、el、state 等等是 app.js 的，呼叫時才會讀。
 "use strict";
@@ -11,15 +12,21 @@ const CERT_COLORS = { paper: "#fbf4e6", ink: "#2b211a", muted: "#7a6a5c", accent
 const SERIF = '"Songti TC", "Noto Serif TC", "PMingLiU", Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", "AppleMyungjo", "Noto Serif KR", "Noto Naskh Arabic", "Geeza Pro", serif';
 const SANS = '-apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Segoe UI", "PingFang SC", "Noto Sans SC", "Apple SD Gothic Neo", "Noto Sans KR", "Geeza Pro", "Noto Sans Arabic", sans-serif';
 
-function certStatus() {
-  // 只算主線，支線是額外的
-  const missing = mainChapters().flatMap((ch) => ch.required).filter((id) => !state.stamps[id]);
-  const passedChapters = mainChapters().filter((ch) => chapterStatus(ch).passed).length;
-  const ready = missing.length === 0;
-  const ids = mainStationIds();
+// region："jo"＝約旦主線證書（支線不算）；"sy"＝鄰國篇敘利亞的證書（2026-12-30 加，兩張各算各的）
+const certChapters = (region) => (region === "sy" ? syChapters() : mainChapters());
+const certIds = (region) => certChapters(region).flatMap((c) => c.required.concat(c.bonus));
+// 敘利亞證書的文字 key 前面加 sy（例如 certTitle → syCertTitle）；沒有另外寫的就用約旦那句
+const certKey = (region, k) => (region === "sy" && T["sy" + k[0].toUpperCase() + k.slice(1)] ? "sy" + k[0].toUpperCase() + k.slice(1) : k);
+function certStatus(region) {
+  const chs = certChapters(region);
+  const missing = chs.flatMap((ch) => ch.required).filter((id) => !state.stamps[id]);
+  const reqChs = chs.filter((ch) => ch.required.length);
+  const passedChapters = reqChs.filter((ch) => chapterStatus(ch).passed).length;
+  const ready = chs.length > 0 && missing.length === 0;
+  const ids = certIds(region);
   const stamped = ids.filter((id) => state.stamps[id]).length;
   const stars = ids.filter((id) => state.stars[id]).length;
-  return { ready, gold: ready && stamped === ids.length, missing: missing.length, passedChapters, stamped, stars, total: ids.length };
+  return { ready, gold: ready && stamped === ids.length, missing: missing.length, passedChapters, reqChapters: reqChs.length, stamped, stars, total: ids.length };
 }
 
 function loadCertName() {
@@ -34,33 +41,35 @@ function cleanName(raw) {
 }
 
 // ---------- 護照分頁裡的證書卡片 ----------
-function certCard() {
-  const cs = certStatus();
+function certCard(region) {
+  region = region === "sy" ? "sy" : "jo";
+  const k = (x) => certKey(region, x);
+  const cs = certStatus(region), nCh = cs.reqChapters;
   const card = el("div", { class: "card cert-card" + (cs.gold ? " gold" : "") },
-    el("h2", null, t("certTitle")),
-    el("p", { class: "muted" }, t("certHow", { n: mainStationIds().length })));
+    el("h2", null, t(k("certTitle"))),
+    el("p", { class: "muted" }, t(k("certHow"), { n: cs.total })));
   if (!cs.ready) {
     card.append(
-      el("p", null, el("b", null, t("certLeft", { a: cs.missing, b: cs.passedChapters, c: mainChapters().length }))),
-      el("div", { class: "progress" }, el("i", { style: `width:${Math.round((cs.passedChapters / mainChapters().length) * 100)}%` })));
+      el("p", null, el("b", null, t("certLeft", { a: cs.missing, b: cs.passedChapters, c: nCh }))),
+      el("div", { class: "progress" }, el("i", { style: `width:${Math.round((cs.passedChapters / Math.max(nCh, 1)) * 100)}%` })));
     return card;
   }
   const input = el("input", { class: "text-input", type: "text", maxlength: "40", value: loadCertName(), placeholder: t("certNameHint"), "aria-label": t("certName") });
   const out = el("div", { class: "cert-out" });
   card.append(
-    el("p", null, el("b", null, cs.gold ? t("certGoldReady") : t("certReady"))),
+    el("p", null, el("b", null, cs.gold ? t("certGoldReady") : t(k("certReady")))),
     el("label", { class: "field" }, el("span", null, t("certName")), input),
-    el("button", { class: "btn", type: "button", onclick: () => makeCertificate(cleanName(input.value), out) }, t("certMake")),
+    el("button", { class: "btn", type: "button", onclick: () => makeCertificate(cleanName(input.value), out, region) }, t("certMake")),
     el("p", { class: "muted" }, t("certPrivacy")),
     out,
     noteCount() ? el("button", { class: "btn ghost", type: "button", onclick: downloadJournal }, t("journalDownload")) : null);
   return card;
 }
 
-function makeCertificate(name, out) {
+function makeCertificate(name, out, region) {
   saveCertName(name);
   let canvas;
-  try { canvas = drawCertificate(name); } catch (e) {
+  try { canvas = drawCertificate(name, region); } catch (e) {
     console.error("[BibleTrail] 證書畫不出來", e);
     out.replaceChildren(el("p", { class: "warn" }, "⚠️ " + e.message));
     return;
@@ -68,7 +77,7 @@ function makeCertificate(name, out) {
   canvas.toBlob((blob) => {
     if (!blob) { out.replaceChildren(el("p", { class: "warn" }, "⚠️ canvas")); return; }
     const url = URL.createObjectURL(blob);
-    const file = `bible-trail-certificate-${lang}.png`;
+    const file = `bible-trail-certificate${region === "sy" ? "-syria" : ""}-${lang}.png`;
     const shareBtn = canShareFile(blob, file)
       ? el("button", { class: "btn ghost", type: "button", onclick: () => shareCertificate(blob, file) }, t("certShare"))
       : null;
@@ -89,8 +98,9 @@ function shareCertificate(blob, name) {
 }
 
 // ---------- 畫證書 ----------
-function drawCertificate(name) {
-  const cs = certStatus();
+function drawCertificate(name, region) {
+  const cs = certStatus(region);
+  const k = (x) => certKey(region, x);
   const C = CERT_COLORS;
   const canvas = document.createElement("canvas");
   canvas.width = CERT_W; canvas.height = CERT_H;
@@ -114,7 +124,7 @@ function drawCertificate(name) {
   let y = 170;
   text(g, "✦  " + t("appName") + "  ✦", cx, y, `600 34px ${SANS}`, C.accent);
   y += 100;
-  y = wrap(g, t("certHeading"), cx, y, CERT_W - 220, 76, `700 64px ${SERIF}`, C.ink);
+  y = wrap(g, t(k("certHeading")), cx, y, CERT_W - 220, 76, `700 64px ${SERIF}`, C.ink);
   if (cs.gold) { text(g, "★ " + t("certGoldHeading") + " ★", cx, y - 6, `700 36px ${SERIF}`, C.gold); y += 44; }
   rule(g, cx, y - 20, 360, cs.gold ? C.gold : C.line);
   y += 70;
@@ -122,13 +132,15 @@ function drawCertificate(name) {
   y += 110;
   y = wrap(g, name || t("certAnon"), cx, y, CERT_W - 240, 96, `700 ${fitSize(g, name || t("certAnon"), 84, CERT_W - 240)}px ${SERIF}`, C.accent);
   y += 10;
-  y = wrap(g, t("certBody"), cx, y, CERT_W - 300, 52, `400 34px ${SERIF}`, C.ink);
+  y = wrap(g, t(k("certBody")), cx, y, CERT_W - 300, 52, `400 34px ${SERIF}`, C.ink);
   y += 30;
-  text(g, quote(pick(rankFor(stampCount()))), cx, y, `700 56px ${SERIF}`, cs.gold ? C.gold : C.accent);
+  // 稱號：約旦用目前的稱號；敘利亞篇用 data-sy.js 的 SY_INFO.title
+  const title = region === "sy" && window.SY_INFO ? pick(SY_INFO.title) : pick(rankFor(stampCount()));
+  text(g, quote(title), cx, y, `700 56px ${SERIF}`, cs.gold ? C.gold : C.accent);
   y += 100;
 
   // 九章徽章：金色版的章節加金圈
-  const chs = mainChapters();
+  const chs = certChapters(region);
   const gap = 112, startX = cx - ((chs.length - 1) * gap) / 2;
   chs.forEach((ch, i) => {
     const x = startX + i * gap, st = chapterStatus(ch);
@@ -142,13 +154,13 @@ function drawCertificate(name) {
 
   text(g, t("certStats", { a: cs.stamped, b: cs.total, c: cs.stars }), cx, y, `600 32px ${SANS}`, C.ink);
   y += 54;
-  const times = Object.values(state.stamps).map((s) => s.t).sort((a, b) => a - b);
+  const times = certIds(region).filter((id) => state.stamps[id]).map((id) => state.stamps[id].t).sort((a, b) => a - b);
   const reqTimes = chs.flatMap((ch) => ch.required).map((id) => state.stamps[id].t);
   text(g, t("certDates", { d1: fmtDate(times[0]), d2: fmtDate(Math.max(...reqTimes)) }), cx, y, `400 28px ${SANS}`, C.muted);
   y += 90;
 
   // 經文（三種譯本照語言挑）
-  const v = verseOf(CERTIFICATE.verses[0]);
+  const v = verseOf(region === "sy" && window.SY_INFO ? SY_INFO.verses[0] : CERTIFICATE.verses[0]);
   if (v) {
     rule(g, cx, y - 40, 200, C.line);
     // 經文在下一節才講完，結尾的逗號改成「…」
@@ -158,7 +170,7 @@ function drawCertificate(name) {
   }
 
   // 底部印章
-  seal(g, CERT_W - 180, CERT_H - 170, cs.gold ? C.gold : C.accent);
+  seal(g, CERT_W - 180, CERT_H - 170, cs.gold ? C.gold : C.accent, chs.length, region === "sy" ? "SYRIA" : "JORDAN");
   text(g, "Benson and Esther", 220, CERT_H - 150, `600 26px ${SANS}`, C.muted);
   text(g, location.host + location.pathname.replace(/index\.html$/, ""), cx, CERT_H - 100, `400 24px ${SANS}`, C.muted);
   return canvas;
@@ -192,15 +204,15 @@ function wrap(g, s, x, y, maxW, lineH, font, color) {
   if (line.trim()) { g.fillText(line.trim(), x, y); y += lineH; }
   return y;
 }
-function seal(g, x, y, color) {
+function seal(g, x, y, color, n, place) {
   g.save();
   g.translate(x, y); g.rotate(-0.15);
   g.strokeStyle = color; g.fillStyle = color;
   g.lineWidth = 5; g.beginPath(); g.arc(0, 0, 78, 0, Math.PI * 2); g.stroke();
   g.lineWidth = 2; g.beginPath(); g.arc(0, 0, 66, 0, Math.PI * 2); g.stroke();
   g.textAlign = "center";
-  g.font = `700 26px ${SANS}`; g.fillText("✦ " + mainChapters().length + " ✦", 0, -14);
-  g.font = `600 17px ${SANS}`; g.fillText("JORDAN", 0, 14);
+  g.font = `700 26px ${SANS}`; g.fillText("✦ " + n + " ✦", 0, -14);
+  g.font = `600 17px ${SANS}`; g.fillText(place, 0, 14);
   g.fillText("BIBLE TRAIL", 0, 36);
   g.restore();
 }

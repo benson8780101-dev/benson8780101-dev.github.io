@@ -23,6 +23,8 @@
       <p class="rank" id="rank"></p>
     </div>
   </div>
+  <div class="top-actions">
+  <button class="lang country-btn" id="countryBtn" type="button" hidden></button>
   <select class="lang" id="langSel" aria-label="語言 Language Idioma Sprache Langue Taal 언어 اللغة">
     <option value="zh">繁體中文</option>
     <option value="zhs">简体中文</option>
@@ -36,6 +38,7 @@
     <option value="ar">العربية</option>
     <option value="ko">한국어</option>
   </select>
+  </div>
 </header>
 
 <main>
@@ -57,11 +60,14 @@
 </nav>
 
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true"></div>
+<!-- 選國家畫面、進敘利亞的安全提醒畫面（蓋在最上面） -->
+<div class="gate" id="gate" hidden role="dialog" aria-modal="true"></div>
 <div class="toast" id="toast" hidden role="status"></div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="verses.js"></script>
 <script src="data.js"></script>
+<script src="data-sy.js"></script>
 <script src="data-pt.js"></script>
 <script src="trips.js"></script>
 <script src="cert.js"></script>

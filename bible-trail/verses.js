@@ -57,6 +57,14 @@ window.VERSES = {
   "en": "Jehoshaphat made ships of Tarshish to go to Ophir for gold: but they didn’t go; for the ships were broken at Ezion Geber.",
   "pt": "Havia Josafá feito navios em Társis, os quais haviam de ir a Ofir por ouro; mas não foram, porque se romperam em Eziom-Geber."
  },
+ "1 Kgs 4:24": {
+  "zhRef": "列王紀上 4:24",
+  "enRef": "1 Kings 4:24",
+  "ptRef": "1 Reis 4:24",
+  "zh": "所羅門管理大河西邊的諸王，以及從提弗薩直到迦薩的全地，四境盡都平安。",
+  "en": "For he had dominion over all on this side the River, from Tiphsah even to Gaza, over all the kings on this side the River: and he had peace on all sides around him.",
+  "pt": "Porque ele senhoreava em toda a região que estava da outra parte do rio, desde Tifsa até Gaza, sobre todos os reis da outra parte do rio; e teve paz por todos os lados em derredor seu."
+ },
  "1 Kgs 7:46": {
   "zhRef": "列王紀上 7:46",
   "enRef": "1 Kings 7:46",
@@ -89,6 +97,14 @@ window.VERSES = {
   "en": "When the inhabitants of Jabesh Gilead heard concerning him that which the Philistines had done to Saul, all the valiant men arose, and went all night, and took the body of Saul and the bodies of his sons from the wall of Beth Shan; and they came to Jabesh, and burnt them there. They took their bones, and buried them under the tamarisk tree in Jabesh, and fasted seven days.",
   "pt": "Mas ouvindo os de Jabes de Gileade isto que os filisteus fizeram a Saul, Todos os homens valentes se levantaram, e andaram toda aquela noite, e tiraram o corpo de Saul e os corpos de seus filhos do muro de Bete-Seã; e vindo a Jabes, queimaram-nos ali. E tomando seus ossos, sepultaram-nos debaixo de uma árvore em Jabes, e jejuaram durante sete dias."
  },
+ "2 Chr 8:4": {
+  "zhRef": "歷代志下 8:4",
+  "enRef": "2 Chronicles 8:4",
+  "ptRef": "2 Crônicas 8:4",
+  "zh": "所羅門建造曠野裡的達莫，又建造哈馬所有的積貨城……",
+  "en": "He built Tadmor in the wilderness, and all the storage cities, which he built in Hamath.",
+  "pt": "E edificou a Tadmor no deserto, e todas as cidades de armazéns que edificou em Hamate."
+ },
  "2 Cor 11:32": {
   "zhRef": "哥林多後書 11:32",
   "enRef": "2 Corinthians 11:32",
@@ -97,6 +113,22 @@ window.VERSES = {
   "en": "In Damascus the governor under King Aretas guarded the city of the Damascenes desiring to arrest me.",
   "pt": "Em Damasco, o governador subordinado ao Rei Aretas pôs guardas na cidade dos damascenos, querendo me prender."
  },
+ "2 Cor 11:32-33": {
+  "zhRef": "哥林多後書 11:32-33",
+  "enRef": "2 Corinthians 11:32-33",
+  "ptRef": "2 Coríntios 11:32-33",
+  "zh": "在大馬士革的亞哩達王手下的提督把守大馬士革城，要捉拿我，我就從窗戶中，在筐子裡，從城牆上被人縋下去，脫離了他的手。",
+  "en": "In Damascus the governor under King Aretas guarded the city of the Damascenes desiring to arrest me. Through a window I was let down in a basket by the wall, and escaped his hands.",
+  "pt": "Em Damasco, o governador subordinado ao Rei Aretas pôs guardas na cidade dos damascenos, querendo me prender. E me fizeram descer num cesto por uma janela da muralha da cidade , e assim escapei das mãos dele."
+ },
+ "2 Kgs 14:25": {
+  "zhRef": "列王紀下 14:25",
+  "enRef": "2 Kings 14:25",
+  "ptRef": "2 Reis 14:25",
+  "zh": "他收回以色列邊界之地，從哈馬口直到亞拉巴海，正如耶和華─以色列的　神藉他僕人迦特希弗人亞米太的兒子先知約拿所說的。",
+  "en": "He restored the border of Israel from the entrance of Hamath to the sea of the Arabah, according to Yahweh’s word, the God of Israel, which he spoke by his servant Jonah the son of Amittai, the prophet, who was of Gath Hepher.",
+  "pt": "Ele restituiu os termos de Israel desde a entrada de Hamate até o mar da planície, conforme à palavra do SENHOR Deus de Israel, a qual havia ele falado por seu servo Jonas filho de Amitai, profeta que foi de Gate-Hefer."
+ },
  "2 Kgs 14:7": {
   "zhRef": "列王紀下 14:7",
   "enRef": "2 Kings 14:7",
@@ -104,6 +136,30 @@ window.VERSES = {
   "zh": "亞瑪謝在鹽谷殺了以東人一萬，又攻取了西拉，改名叫約帖，直到今日。",
   "en": "He killed of Edom in the Valley of Salt ten thousand, and took Sela by war, and called its name Joktheel, to this day.",
   "pt": "Este feriu também dez mil edomitas no vale das salinas, e tomou a Selá por guerra, e chamou-a Jocteel, até hoje."
+ },
+ "2 Kgs 17:6": {
+  "zhRef": "列王紀下 17:6",
+  "enRef": "2 Kings 17:6",
+  "ptRef": "2 Reis 17:6",
+  "zh": "何細亞第九年亞述王攻取了撒馬利亞，將以色列人擄到亞述，把他們安置在哈臘與歌散的哈博河邊，並米底亞人的城邑。",
+  "en": "In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away to Assyria, and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes.",
+  "pt": "No ano nove de Oseias tomou o rei da Assíria a Samaria, e transportou a Israel a Assíria, e os pôs em Hala, e em Habor, junto ao rio de Gozã, e nas cidades dos medos."
+ },
+ "2 Kgs 19:12": {
+  "zhRef": "列王紀下 19:12",
+  "enRef": "2 Kings 19:12",
+  "ptRef": "2 Reis 19:12",
+  "zh": "我列祖所毀滅的，就是歌散、哈蘭、利色，和屬提．拉撒的伊甸人，這些國的神何曾拯救這些國呢？",
+  "en": "Have the gods of the nations delivered them, which my fathers have destroyed, Gozan, and Haran, and Rezeph, and the children of Eden that were in Telassar?",
+  "pt": "Livraram-nas os deuses das nações, que meus pais destruíram, a saber, Gozã, e Harã, e Rezefe, e os filhos de Éden que estavam em Telassar?"
+ },
+ "2 Kgs 25:6-7": {
+  "zhRef": "列王紀下 25:6-7",
+  "enRef": "2 Kings 25:6-7",
+  "ptRef": "2 Reis 25:6-7",
+  "zh": "迦勒底人就拿住王，帶他到在利比拉的巴比倫王那裡審判他。在西底家眼前殺了他的眾子，並且剜了西底家的眼睛，用銅鍊鎖著他，帶到巴比倫去。",
+  "en": "Then they took the king, and carried him up to the king of Babylon to Riblah; and they gave judgment on him. They killed the sons of Zedekiah before his eyes, and put out the eyes of Zedekiah, and bound him in fetters, and carried him to Babylon.",
+  "pt": "Tomado, pois, o rei, trouxeram-no ao rei da Babilônia a Ribla, e proferiram contra ele sentença. E degolaram aos filhos de Zedequias em sua presença; e a Zedequias tiraram os olhos, e acorrentado com correntes levaram-no à Babilônia."
  },
  "2 Kgs 2:11": {
   "zhRef": "列王紀下 2:11",
@@ -144,6 +200,14 @@ window.VERSES = {
   "zh": "摩押王米沙牧養許多羊，每年將十萬羊羔的毛和十萬公綿羊的毛給以色列王進貢。亞哈死後，摩押王背叛以色列王。",
   "en": "Now Mesha king of Moab was a sheep breeder; and he rendered to the king of Israel the wool of one hundred thousand lambs, and of one hundred thousand rams. But when Ahab was dead, the king of Moab rebelled against the king of Israel.",
   "pt": "Então Messa rei de Moabe era proprietário de gados, e pagava ao rei de Israel cem mil cordeiros e cem mil carneiros com suas lãs. Mas morto Acabe, o rei de Moabe se rebelou contra o rei de Israel."
+ },
+ "2 Kgs 5:12": {
+  "zhRef": "列王紀下 5:12",
+  "enRef": "2 Kings 5:12",
+  "ptRef": "2 Reis 5:12",
+  "zh": "「……大馬士革的河亞罷拿和法珥法豈不比以色列的一切水更好嗎？我在那裡沐浴不得潔淨嗎？」於是氣忿忿地轉身去了。",
+  "en": "Aren’t Abanah and Pharpar, the rivers of Damascus, better than all the waters of Israel? Couldn’t I wash in them, and be clean?” So he turned and went away in a rage.",
+  "pt": "Abana e Farpar, rios de Damasco, não são melhores que todas as águas de Israel? Se me lavar neles, não serei também limpo? E voltou-se, e foi-se irritado."
  },
  "2 Kgs 5:14": {
   "zhRef": "列王紀下 5:14",
@@ -233,6 +297,14 @@ window.VERSES = {
   "en": "Please let your servant turn back again, that I may die in my own city, by the grave of my father and my mother. But behold, your servant Chimham; let him go over with my lord the king; and do to him what shall seem good to you.”",
   "pt": "Eu te rogo que deixes voltar a teu servo, e que morra em minha cidade, junto ao sepulcro de meu pai e de minha mãe. Eis aqui teu servo Quimã; que passe ele com meu senhor o rei, e faze-lhe o que bem te parecer."
  },
+ "2 Sam 24:6": {
+  "zhRef": "撒母耳記下 24:6",
+  "enRef": "2 Samuel 24:6",
+  "ptRef": "2 Samuel 24:6",
+  "zh": "又到了基列和他停‧合示地，又到了但‧雅安，繞到西頓……",
+  "en": "then they came to Gilead, and to the land of Tahtim Hodshi; and they came to Dan Jaan, and around to Sidon,",
+  "pt": "Depois vieram a Gileade, e à terra baixa de Hodsi: e dali vieram a Dã-Jaã e ao redor de Sídon."
+ },
  "2 Sam 9:13": {
   "zhRef": "撒母耳記下 9:13",
   "enRef": "2 Samuel 9:13",
@@ -257,6 +329,62 @@ window.VERSES = {
   "en": "Cretans and Arabians: we hear them speaking in our languages the mighty works of God!”",
   "pt": "Cretenses e Árabes, os ouvimos em nossas próprias línguas eles falarem das grandezas de Deus."
  },
+ "Acts 9:11": {
+  "zhRef": "使徒行傳 9:11",
+  "enRef": "Acts 9:11",
+  "ptRef": "Atos 9:11",
+  "zh": "主對他說：「起來！往直街去，在猶大的家裡，訪問一個大數人，名叫掃羅。他正禱告……」",
+  "en": "The Lord said to him, “Arise, and go to the street which is called Straight, and inquire in the house of Judahfor one named Saul, a man of Tarsus. For behold, he is praying,",
+  "pt": "E o Senhor lhe disse : Levanta-te, e vai a rua chamada Direita, e pergunta na casa de Judas por um chamado Saulo, de Tarso; porque que ele ora."
+ },
+ "Acts 9:13-15": {
+  "zhRef": "使徒行傳 9:13-15",
+  "enRef": "Acts 9:13-15",
+  "ptRef": "Atos 9:13-15",
+  "zh": "亞拿尼亞回答說：「主啊，我聽見許多人說：這人怎樣在耶路撒冷多多苦害你的聖徒，並且他在這裡有從祭司長得來的權柄捆綁一切求告你名的人。」主對亞拿尼亞說：「你只管去！他是我所揀選的器皿，要在外邦人和君王，並以色列人面前宣揚我的名。……」",
+  "en": "But Ananias answered, “Lord, I have heard from many about this man, how much evil he did to your saints at Jerusalem. Here he has authority from the chief priests to bind all who call on your name.” But the Lord said to him, “Go your way, for he is my chosen vessel to bear my name before the nations and kings, and the children of Israel.",
+  "pt": "E Ananias respondeu: Senhor, eu ouvi de muitos sobre este homem, quantos males ele tem feito aos teus santos em Jerusalém; E aqui ele tem poder dos chefes dos sacerdotes para prender a todos os que invocam o teu nome. Mas o Senhor lhe disse: Vai, porque este me é um vaso escolhido para levar meu nome diante dos gentios, e dos reis, e dos filhos de Israel;"
+ },
+ "Acts 9:17": {
+  "zhRef": "使徒行傳 9:17",
+  "enRef": "Acts 9:17",
+  "ptRef": "Atos 9:17",
+  "zh": "亞拿尼亞就去了，進入那家，把手按在掃羅身上，說：「兄弟掃羅，在你來的路上向你顯現的主，就是耶穌，打發我來，叫你能看見，又被聖靈充滿。」",
+  "en": "Ananias departed, and entered into the house. Laying his hands on him, he said, “Brother Saul, the Lord, who appeared to you on the road by which you came, has sent me, that you may receive your sight, and be filled with the Holy Spirit.”",
+  "pt": "E Ananias foi, e entrou na casa; e pondo as mãos sobre ele, disse: Irmão Saulo, o Senhor, que é Jesus, aquele que apareceu a ti no caminho, me enviou para que tu voltes a ver, e sejas cheio do Espírito Santo."
+ },
+ "Acts 9:18": {
+  "zhRef": "使徒行傳 9:18",
+  "enRef": "Acts 9:18",
+  "ptRef": "Atos 9:18",
+  "zh": "掃羅的眼睛上，好像有鱗立刻掉下來，他就能看見。於是起來受了洗……",
+  "en": "Immediately something like scales fell from his eyes, and he received his sight. He arose and was baptized.",
+  "pt": "E logo lhe caíram como que escamas dos olhos, e imediatamente voltou a ver; e levantando-se, foi batizado."
+ },
+ "Acts 9:19": {
+  "zhRef": "使徒行傳 9:19",
+  "enRef": "Acts 9:19",
+  "ptRef": "Atos 9:19",
+  "zh": "吃過飯就健壯了。掃羅和大馬士革的門徒同住了些日子……",
+  "en": "He took food and was strengthened. Saul stayed several days with the disciples who were at Damascus.",
+  "pt": "E ao comer, ele se fortaleceu. E Saulo ficou alguns dias com os discípulos que estavam em Damasco."
+ },
+ "Acts 9:2": {
+  "zhRef": "使徒行傳 9:2",
+  "enRef": "Acts 9:2",
+  "ptRef": "Atos 9:2",
+  "zh": "求文書給大馬士革的各會堂，若是找著信奉這道的人，無論男女，都准他捆綁帶到耶路撒冷。",
+  "en": "and asked for letters from him to the synagogues of Damascus, that if he found any who were of the Way, whether men or women, he might bring them bound to Jerusalem.",
+  "pt": "E pediu-lhe cartas para Damasco, para as sinagogas, para que se achasse alguns deste caminho, tanto homens como mulheres, ele os trouxesse presos a Jerusalém."
+ },
+ "Acts 9:3-5": {
+  "zhRef": "使徒行傳 9:3-5",
+  "enRef": "Acts 9:3-5",
+  "ptRef": "Atos 9:3-5",
+  "zh": "掃羅行路，將到大馬士革，忽然從天上發光，四面照著他；他就仆倒在地，聽見有聲音對他說：「掃羅！掃羅！你為甚麼逼迫我？」他說：「主啊！你是誰？」主說：「我就是你所逼迫的耶穌。……」",
+  "en": "As he traveled, he got close to Damascus, and suddenly a light from the sky shone around him. He fell on the earth, and heard a voice saying to him, “Saul, Saul, why do you persecute me?” He said, “Who are you, Lord?” The Lord said, “I am Jesus, whom you are persecuting.",
+  "pt": "E indo, aconteceu que chegando perto de Damasco, repentinamente brilhou ao redor dele uma luz do céu. E caindo em terra, ouviu ma voz lhe dizendo: Saulo, Saulo, por que me persegues? E ele disse: Quem és, Senhor?E ele disse : Eu sou Jesus, a quem tu persegues."
+ },
  "Amos 1:14": {
   "zhRef": "阿摩司書 1:14",
   "enRef": "Amos 1:14",
@@ -265,6 +393,22 @@ window.VERSES = {
   "en": "But I will kindle a fire in the wall of Rabbah, and it will devour its palaces, with shouting in the day of battle, with a storm in the day of the whirlwind;",
   "pt": "Por isso acenderei fogo no muro de Rabá, que consumirá seus palácios com grito no dia de batalha, com tempestade no dia do vento forte."
  },
+ "Amos 1:5": {
+  "zhRef": "阿摩司書 1:5",
+  "enRef": "Amos 1:5",
+  "ptRef": "Amós 1:5",
+  "zh": "我必折斷大馬士革的門閂，剪除亞文平原的居民和伯•伊甸掌權的。亞蘭人必被擄到吉珥。這是耶和華說的。",
+  "en": "I will break the bar of Damascus, and cut off the inhabitant from the valley of Aven, and him who holds the scepter from the house of Eden; and the people of Syria shall go into captivity to Kir,” says Yahweh.",
+  "pt": "E quebrarei o ferrolho de Damasco, e exterminarei o morador do vale de Áven, e o dono do cetro de de Bete-Éden; e o povo da Síria será levado em cativeiro a Quir, diz o SENHOR."
+ },
+ "Amos 6:2": {
+  "zhRef": "阿摩司書 6:2",
+  "enRef": "Amos 6:2",
+  "ptRef": "Amós 6:2",
+  "zh": "你們要過到甲尼察看，從那裡往大城哈馬去，又下到非利士人的迦特。看那些比你們的國還強嗎？境界比你們的境界還寬嗎？",
+  "en": "Go to Calneh, and see; and from there go to Hamath the great; then go down to Gath of the Philistines. are they better than these kingdoms? or is their border greater than your border?",
+  "pt": "Passai a Calné, e vede; e dali ide à grande Hamate; depois descei a Gate dos filisteus; por acaso são aqueles reinos melhores que estes, ou seu território maior que vosso território?"
+ },
  "Deut 1:1": {
   "zhRef": "申命記 1:1",
   "enRef": "Deuteronomy 1:1",
@@ -272,6 +416,14 @@ window.VERSES = {
   "zh": "以下所記的是摩西在約旦河東的曠野、疏弗對面的亞拉巴─就是巴蘭、陀弗、拉班、哈洗錄、底撒哈中間─向以色列眾人所說的話。",
   "en": "These are the words which Moses spoke to all Israel beyond the Jordan in the wilderness, in the Arabah over against Suf, between Paran, Tophel, Laban, Hazeroth, and Dizahab.",
   "pt": "Estas são as palavras que falou Moisés a todo Israel desta parte do Jordão no deserto, na planície diante do mar Vermelho, entre Parã, e Tofel, e Labã, e Hazerote, e Di-Zaabe."
+ },
+ "Deut 1:4": {
+  "zhRef": "申命記 1:4",
+  "enRef": "Deuteronomy 1:4",
+  "ptRef": "Deuteronômio 1:4",
+  "zh": "那時，他已經擊殺了住希實本的亞摩利王西宏和住以得來、亞斯他錄的巴珊王噩。",
+  "en": "after he had struck Sihon the king of the Amorites, who lived in Heshbon, and Og the king of Bashan, who lived in Ashtaroth, at Edrei.",
+  "pt": "Depois que feriu a Seom rei dos amorreus, que habitava em Hesbom, e a Ogue rei de Basã, que habitava em Astarote em Edrei:"
  },
  "Deut 1:5": {
   "zhRef": "申命記 1:5",
@@ -329,6 +481,14 @@ window.VERSES = {
   "en": "Yahweh said to me, “Don’t bother Moab, neither contend with them in battle; for I will not give you any of his land for a possession; because I have given Ar to the children of Lot for a possession.”",
   "pt": "E o SENHOR me disse: Não perturbeis a Moabe, nem te empenhes com eles em guerra, que não te darei possessão de sua terra; porque eu dei a Ar por herança aos filhos de Ló."
  },
+ "Deut 32:14": {
+  "zhRef": "申命記 32:14",
+  "enRef": "Deuteronomy 32:14",
+  "ptRef": "Deuteronômio 32:14",
+  "zh": "也吃牛的奶油，羊的奶，羊羔的脂油，巴珊所出的公綿羊和山羊，與上好的麥子，也喝葡萄汁釀的酒。",
+  "en": "butter from the herd, and milk from the flock, with fat of lambs, rams of the breed of Bashan, and goats, with the finest of the wheat. From the blood of the grape, you drank wine.",
+  "pt": "Manteiga de vacas e leite de ovelhas, Com gordura de cordeiros, E carneiros de Basã; também machos de bode, Com o melhor do trigo: E sangue de uva bebeste, vinho puro."
+ },
  "Deut 34:1": {
   "zhRef": "申命記 34:1",
   "enRef": "Deuteronomy 34:1",
@@ -361,6 +521,14 @@ window.VERSES = {
   "en": "So Moses the servant of Yahweh died there in the land of Moab, according to Yahweh’s word. He buried him in the valley in the land of Moab opposite Beth Peor, but no man knows where his tomb is to this day.",
   "pt": "E morreu ali Moisés servo do SENHOR, na terra de Moabe, conforme o dito do SENHOR. E enterrou-o no vale, em terra de Moabe, em frente de Bete-Peor; e ninguém sabe seu sepulcro até hoje."
  },
+ "Deut 3:10": {
+  "zhRef": "申命記 3:10",
+  "enRef": "Deuteronomy 3:10",
+  "ptRef": "Deuteronômio 3:10",
+  "zh": "就是奪了平原的各城、基列全地、巴珊全地，直到撒迦和以得來，都是巴珊王噩國內的城邑。",
+  "en": "We took all the cities of the plain, and all Gilead, and all Bashan, to Salecah and Edrei, cities of the kingdom of Og in Bashan.",
+  "pt": "Todas as cidades da planície, e todo Gileade, e todo Basã até Salcá e Edrei, cidades do reino de Ogue em Basã."
+ },
  "Deut 3:11": {
   "zhRef": "申命記 3:11",
   "enRef": "Deuteronomy 3:11",
@@ -368,6 +536,22 @@ window.VERSES = {
   "zh": "（利乏音人所剩下的只有巴珊王噩。他的床是鐵的，長九肘，寬四肘，都是以人肘為度。現今豈不是在亞捫人的拉巴嗎？）",
   "en": "(For only Og king of Bashan remained of the remnant of the Rephaim. Behold, his bedstead was a bedstead of iron. Isn’t it in Rabbah of the children of Ammon? Nine cubits was its length, and four cubits its breadth, after the cubit of a man.)",
   "pt": "Porque somente Ogue rei de Basã havia restado dos gigantes que restaram. Eis que sua cama, uma cama de ferro, não está em Rabá dos filhos de Amom?; o comprimento dela de nove côvados, e sua largura de quatro côvados, ao côvado de um homem."
+ },
+ "Deut 3:4": {
+  "zhRef": "申命記 3:4",
+  "enRef": "Deuteronomy 3:4",
+  "ptRef": "Deuteronômio 3:4",
+  "zh": "那時，我們奪了他所有的城，共有六十座，沒有一座城不被我們所奪。這為亞珥歌伯的全境，就是巴珊地噩王的國。",
+  "en": "We took all his cities at that time. There was not a city which we didn’t take from them; sixty cities, all the region of Argob, the kingdom of Og in Bashan.",
+  "pt": "E tomamos então todas suas cidades; não restou cidade que não lhes tomássemos: sessenta cidades, toda a terra de Argobe, do reino de Ogue em Basã."
+ },
+ "Deut 3:9": {
+  "zhRef": "申命記 3:9",
+  "enRef": "Deuteronomy 3:9",
+  "ptRef": "Deuteronômio 3:9",
+  "zh": "（這黑門山，西頓人稱為西連，亞摩利人稱為示尼珥）……",
+  "en": "(The Sidonians call Hermon Sirion, and the Amorites call it Senir.)",
+  "pt": "(Os sidônios chamam a Hermom Siriom; e os amorreus, Senir:)"
  },
  "Deut 4:43": {
   "zhRef": "申命記 4:43",
@@ -393,6 +577,30 @@ window.VERSES = {
   "en": "You shall take a bunch of hyssop, and dip it in the blood that is in the basin, and strike the lintel and the two door posts with the blood that is in the basin; and none of you shall go out of the door of his house until the morning.",
   "pt": "E tomai um molho de hissopo, e molhai-lhe no sangue que estará em uma bacia, e untai a verga e os dois postes com o sangue que estará na bacia; e nenhum de vós saia das portas de sua casa até a manhã."
  },
+ "Ezek 27:11": {
+  "zhRef": "以西結書 27:11",
+  "enRef": "Ezekiel 27:11",
+  "ptRef": "Ezequiel 27:11",
+  "zh": "亞發人和你的軍隊都在你四圍的牆上，你的望樓也有勇士；他們懸掛盾牌，成全你的美麗。",
+  "en": "The men of Arvad with your army were on your walls all around, and valorous men were in your towers; they hanged their shields on your walls all around; they have perfected your beauty.",
+  "pt": "Os filhos de Arvade e teu exército estavam sobre teus muros ao redor, e os gamaditas em tuas torres; penduravam seus escudos sobre teus muros ao redor; eles aperfeiçoavam tua beleza."
+ },
+ "Ezek 27:18": {
+  "zhRef": "以西結書 27:18",
+  "enRef": "Ezekiel 27:18",
+  "ptRef": "Ezequiel 27:18",
+  "zh": "大馬士革人因你的工作很多，又因你多有各類的財物，就拿黑本酒和白羊毛與你交易。",
+  "en": "Damascus was your merchant for the multitude of your handiworks, by reason of the multitude of all kinds of riches, with the wine of Helbon, and white wool.",
+  "pt": "Damasco negociava contigo, por causa da abundância de tuas obras, pela abundância de todas as variedades de bens; com vinho de Helbom, e lã branca."
+ },
+ "Ezek 27:8": {
+  "zhRef": "以西結書 27:8",
+  "enRef": "Ezekiel 27:8",
+  "ptRef": "Ezequiel 27:8",
+  "zh": "西頓和亞發的居民作你盪槳的。泰爾啊，你中間的智慧人作掌舵的。",
+  "en": "The inhabitants of Sidon and Arvad were your rowers: your wise men, Tyre, were in you, they were your pilots.",
+  "pt": "Os moradores de Sidom e de Arvade eram teus remadores; teus sábios, ó Tiro, que estavam em ti, eles foram teus pilotos."
+ },
  "Ezek 47:10": {
   "zhRef": "以西結書 47:10",
   "enRef": "Ezekiel 47:10",
@@ -400,6 +608,30 @@ window.VERSES = {
   "zh": "必有漁夫站在河邊，從隱‧基底直到隱‧以革蓮，都作曬（或譯：張）網之處。那魚各從其類，好像大海的魚甚多。",
   "en": "It shall happen, that fishermen shall stand by it: from En Gedi even to En Eglaim shall be a place for the spreading of nets; their fish shall be after their kinds, as the fish of the great sea, exceeding many.",
   "pt": "Será também que pescadores estarão junto a ele; desde En-Gedi até En-Eglaim haverá lugares para se estender redes; seus peixes serão segundo suas espécies, como os peixes do grande mar, muitos em grande quantidade."
+ },
+ "Ezek 47:15": {
+  "zhRef": "以西結書 47:15",
+  "enRef": "Ezekiel 47:15",
+  "ptRef": "Ezequiel 47:15",
+  "zh": "「地的四界乃是如此：北界從大海往希特倫，直到西達達口。……」",
+  "en": "This shall be the border of the land: On the north side, from the great sea, by the way of Hethlon, to the entrance of Zedad;",
+  "pt": "E este será o limite da terra para o lado norte: desde o grande mar, a caminho de Hetlom vindo a Zedade;"
+ },
+ "Ezek 47:16": {
+  "zhRef": "以西結書 47:16",
+  "enRef": "Ezekiel 47:16",
+  "ptRef": "Ezequiel 47:16",
+  "zh": "又往哈馬、比羅他、西伯蓮（西伯蓮在大馬士革與哈馬兩界中間），到浩蘭邊界的哈撒‧哈提干。",
+  "en": "Hamath, Berothah, Sibraim, which is between the border of Damascus and the border of Hamath; Hazer Hatticon, which is by the border of Hauran.",
+  "pt": "Hamate, Berota, Sibraim (que está entre o limite de Damasco e o limite de Hamate); Hazer- Haticom, que está junto ao limite de Haurã."
+ },
+ "Ezek 47:17": {
+  "zhRef": "以西結書 47:17",
+  "enRef": "Ezekiel 47:17",
+  "ptRef": "Ezequiel 47:17",
+  "zh": "這樣，境界從海邊往大馬士革地界上的哈薩‧以難，北邊以哈馬地為界。這是北界。",
+  "en": "The border from the sea, shall be Hazar Enon at the border of Damascus; and on the north northward is the border of Hamath. This is the north side.",
+  "pt": "E o limite será desde o mar até Haser-Enom, ao limite de Damasco ao norte, e ao limite de Hamate; este será o lado norte."
  },
  "Ezek 47:8": {
   "zhRef": "以西結書 47:8",
@@ -424,6 +656,14 @@ window.VERSES = {
   "zh": "也沒有上耶路撒冷去見那些比我先作使徒的，惟獨往阿拉伯去，後又回到大馬士革。",
   "en": "nor did I go up to Jerusalem to those who were apostles before me, but I went away into Arabia. Then I returned to Damascus.",
   "pt": "nem subi a Jerusalém para os que já eram apóstolos antes de mim; em vez disso, parti para a Arábia, e voltei outra vez a Damasco."
+ },
+ "Gen 15:2": {
+  "zhRef": "創世記 15:2",
+  "enRef": "Genesis 15:2",
+  "ptRef": "Gênesis 15:2",
+  "zh": "亞伯蘭說：「主耶和華啊，我既無子，你還賜我甚麼呢？並且要承受我家業的是大馬士革人以利以謝。」",
+  "en": "Abram said, “Lord Yahweh, what will you give me, since I go childless, and he who will inherit my estate is Eliezer of Damascus?”",
+  "pt": "Abrão respondeu: Senhor DEUS, que me darás, sendo que não tenho filho, e o herdeiro da minha casa é Eliézer de Damasco?"
  },
  "Gen 19:22-23": {
   "zhRef": "創世記 19:22-23",
@@ -561,6 +801,14 @@ window.VERSES = {
   "en": "Therefore a battle roar will arise among your people, and all your fortresses will be destroyed, as Shalman destroyed Beth Arbel in the day of battle. The mother was dashed in pieces with her children.",
   "pt": "Portanto entre teu povo se levantará tumulto, e todas as tuas fortalezas serão destruídas, assim como Salmã destruiu a Bete-Arbel no dia da batalha; ali a mãe foram despedaçada com seus filhos."
  },
+ "Isa 14:13": {
+  "zhRef": "以賽亞書 14:13",
+  "enRef": "Isaiah 14:13",
+  "ptRef": "Isaías 14:13",
+  "zh": "你心裡曾說：我要升到天上；我要高舉我的寶座在　神眾星以上；我要坐在聚會的山上，在北方的極處。",
+  "en": "You said in your heart, “I will ascend into heaven! I will exalt my throne above the stars of God! I will sit on the mountain of assembly, in the far north!",
+  "pt": "E tu dizias em teu coração: Subirei ao céu; levantarei o meu trono acima das estrelas de Deus, e me sentarei no monte da congregação, nas regiões distantes do norte."
+ },
  "Isa 15:4": {
   "zhRef": "以賽亞書 15:4",
   "enRef": "Isaiah 15:4",
@@ -577,6 +825,14 @@ window.VERSES = {
   "en": "Gladness is taken away, and joy out of the fruitful field; and in the vineyards there will be no singing, neither joyful noise. Nobody will tread out wine in the presses. I have made the shouting stop.",
   "pt": "E foram tirados a alegria e o prazer do campo frutífero; e nas vinhas não se canta, nem grito de alegria se faz; o pisador não pisará as uvas nos lagares; eu pus fim aos clamores de alegria."
  },
+ "Isa 36:19": {
+  "zhRef": "以賽亞書 36:19",
+  "enRef": "Isaiah 36:19",
+  "ptRef": "Isaías 36:19",
+  "zh": "哈馬和亞珥拔的神在哪裡呢？西法瓦音的神在哪裡呢？他們曾救撒馬利亞脫離我的手嗎？",
+  "en": "Where are the gods of Hamath and Arpad? Where are the gods of Sepharvaim? Have they delivered Samaria from my hand?",
+  "pt": "Onde estão os deuses de Hamate e de Arpade? Onde estão os deuses de Sefarvaim? Por acaso eles livraram a Samaria das minhas mãos?"
+ },
  "Isa 63:1": {
   "zhRef": "以賽亞書 63:1",
   "enRef": "Isaiah 63:1",
@@ -592,6 +848,14 @@ window.VERSES = {
   "zh": "以利亞與我們是一樣性情的人，他懇切禱告，求不要下雨，雨就三年零六個月不下在地上。",
   "en": "Elijah was a man with a nature like ours, and he prayed earnestly that it might not rain, and it didn’t rain on the earth for three years and six months.",
   "pt": "Elias era tão humano quanto nós, e orou insistentemente para não chover; e não choveu sobre a terra por três anos e seis meses."
+ },
+ "Jer 46:2": {
+  "zhRef": "耶利米書 46:2",
+  "enRef": "Jeremiah 46:2",
+  "ptRef": "Jeremias 46:2",
+  "zh": "論到關乎埃及王法老尼哥的軍隊：這軍隊安營在幼發拉底河邊的迦基米施，是巴比倫王尼布甲尼撒在猶大王約西亞的兒子約雅敬第四年所打敗的。",
+  "en": "Of Egypt: concerning the army of Pharaoh Necoh king of Egypt, which was by the river Euphrates in Carchemish, which Nebuchadnezzar king of Babylon struck in the fourth year of Jehoiakim the son of Josiah, king of Judah.",
+  "pt": "Quanto ao Egito: contra o exército de Faraó Neco, rei do Egito, que estava junto ao rio Eufrates em Carquemis, ao qual Nabucodonosor rei da Babilônia feriu no quarto ano de Jeoaquim filho de Josias, rei de Judá."
  },
  "Jer 48:21": {
   "zhRef": "耶利米書 48:21",
@@ -616,6 +880,14 @@ window.VERSES = {
   "zh": "在基列豈沒有乳香呢？在那裡豈沒有醫生呢？我百姓為何不得痊癒呢？",
   "en": "Is there no balm in Gilead? is there no physician there? why then isn’t the health of the daughter of my people recovered?",
   "pt": "Por acaso não há bálsamo em Gileade, ou não há ali médico? Então por que não houve cura para a filha de meu povo?"
+ },
+ "Job 10:10": {
+  "zhRef": "約伯記 10:10",
+  "enRef": "Job 10:10",
+  "ptRef": "Jó 10:10",
+  "zh": "你不是倒出我來好像奶，使我凝結如同奶餅嗎？",
+  "en": "Haven’t you poured me out like milk, and curdled me like cheese?",
+  "pt": "Por acaso não me derramaste como o leite, e como o queijo me coalhaste?"
  },
  "Job 1:1": {
   "zhRef": "約伯記 1:1",
@@ -705,6 +977,14 @@ window.VERSES = {
   "en": "the waters which came down from above stood, and rose up in one heap, a great way off, at Adam, the city that is beside Zarethan; and those that went down toward the sea of the Arabah, even the Salt Sea, were wholly cut off. Then the people passed over right against Jericho.",
   "pt": "As águas que vinham de cima pararam, e amontoaram-se bem longe, na cidade de Adã, que está ao lado de Zaretã; e as que desciam ao mar das planícies, ao mar Salgado, esgotaram-se e foram totalmente interrompidas; e o povo passou em frente de Jericó."
  },
+ "Judg 11:3": {
+  "zhRef": "士師記 11:3",
+  "enRef": "Judges 11:3",
+  "ptRef": "Juízes 11:3",
+  "zh": "耶弗他就逃避他的弟兄，去住在陀伯地，有些匪徒到他那裡聚集，與他一同出入。",
+  "en": "Then Jephthah fled from his brothers, and lived in the land of Tob: and there were gathered vain fellows to Jephthah, and they went out with him.",
+  "pt": "Fugindo, pois, Jefté por causa de seus irmãos, habitou em terra de Tobe; e juntaram-se com ele homens ociosos, os quais com ele saíam."
+ },
  "Judg 11:32-33": {
   "zhRef": "士師記 11:32-33",
   "enRef": "Judges 11:32-33",
@@ -752,6 +1032,22 @@ window.VERSES = {
   "zh": "「你們看見耶路撒冷被兵圍困，就可知道它成荒場的日子近了。那時，在猶太的應當逃到山上；在城裡的應當出來；在鄉下的不要進城……」",
   "en": "“But when you see Jerusalem surrounded by armies, then know that its desolation is at hand. Then let those who are in Judea flee to the mountains. Let those who are in the midst of her depart. Let those who are in the country not enter therein.",
   "pt": "Porém quando virdes a Jerusalém cercada de exércitos, sabei então, que próxima está sua desolação. Então, os que estiverem na Judeia, fujam para os montes; e os que estiverem no meio dela, saiam, e os que estiverem nos campos, não entrem nela."
+ },
+ "Luke 3:1": {
+  "zhRef": "路加福音 3:1",
+  "enRef": "Luke 3:1",
+  "ptRef": "Lucas 3:1",
+  "zh": "凱撒提庇留在位第十五年，本丟•彼拉多作猶太巡撫，希律作加利利分封的王，他兄弟腓力作以土利亞和特拉可尼地方分封的王，呂撒聶作亞比利尼分封的王……",
+  "en": "Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of the region of Ituraea and Trachonitis, and Lysanias tetrarch of Abilene,",
+  "pt": "No ano quinze do império de Tibério César, sendo Pôncio Pilatos o governador da Judeia, Herodes tetraca da Galileia, e seu irmão Filipe o tetrarca da Itureia e da província de Traconites, e Lisânias o tetrarca de Abilene;"
+ },
+ "Luke 3:2": {
+  "zhRef": "路加福音 3:2",
+  "enRef": "Luke 3:2",
+  "ptRef": "Lucas 3:2",
+  "zh": "亞那和該亞法作大祭司。那時，撒迦利亞的兒子約翰在曠野裡，　神的話臨到他。",
+  "en": "in the high priesthood of Annas and Caiaphas, the word of God came to John, the son of Zacharias, in the wilderness.",
+  "pt": "sendo Anás e Caifás os sumos sacerdotes, a palavra de Deus veio a João, filho de Zacarias, no deserto."
  },
  "Luke 4:27": {
   "zhRef": "路加福音 4:27",
@@ -808,6 +1104,14 @@ window.VERSES = {
   "zh": "隨即差一個護衛兵，吩咐拿約翰的頭來。護衛兵就去，在監裡斬了約翰，把頭放在盤子裡，拿來給女子，女子就給她母親。",
   "en": "Immediately the king sent out a soldier of his guard, and commanded to bring John’s head, and he went and beheaded him in the prison, and brought his head on a platter, and gave it to the young lady; and the young lady gave it to her mother.",
   "pt": "Então logo o rei enviou o executor com a ordem de trazer ali sua cabeça. Ele, foi, e o decapitou na prisão. Em seguida, trouxe a sua cabeça num prato, e o deu à garota; e a garota a deu à sua mãe."
+ },
+ "Mark 6:29": {
+  "zhRef": "馬可福音 6:29",
+  "enRef": "Mark 6:29",
+  "ptRef": "Marcos 6:29",
+  "zh": "約翰的門徒聽見了，就來把他的屍首領去，葬在墳墓裡。",
+  "en": "When his disciples heard this, they came and took up his corpse, and laid it in a tomb.",
+  "pt": "Quando os discípulos dele ouviram isso, vieram, pegaram o seu cadáver, e o puseram num sepulcro."
  },
  "Mark 6:31": {
   "zhRef": "馬可福音 6:31",
@@ -937,6 +1241,14 @@ window.VERSES = {
   "en": "We have shot at them. Heshbon has perished even to Dibon. We have laid waste even to Nophah, Which reaches to Medeba.”",
   "pt": "Mas devastamos o reino deles; pereceu Hesbom até Dibom, E destruímos até Nofá e Medeba."
  },
+ "Num 21:33-34": {
+  "zhRef": "民數記 21:33-34",
+  "enRef": "Numbers 21:33-34",
+  "ptRef": "Números 21:33-34",
+  "zh": "以色列人轉回，向巴珊去。巴珊王噩和他的眾民都出來，在以得來與他們交戰。耶和華對摩西說：「不要怕他！因我已將他和他的眾民，並他的地，都交在你手中；你要待他像從前待住希實本的亞摩利王西宏一般。」",
+  "en": "They turned and went up by the way of Bashan. Og the king of Bashan went out against them, he and all his people, to battle at Edrei. Yahweh said to Moses, “Don’t fear him, for I have delivered him into your hand, with all his people, and his land. You shall do to him as you did to Sihon king of the Amorites, who lived at Heshbon.”",
+  "pt": "E voltaram, e subiram caminho de Basã. E Ogue, rei de Basã, ele e todo o seu povo, saíram contra eles, para lutar em Edrei. Então o SENHOR disse a Moisés: Não tenhas medo dele, que em tua mão o dei, a o e a todo seu povo, e a sua terra; e farás dele como fizeste de Seom, rei dos amorreus, que habitava em Hesbom."
+ },
  "Num 21:9": {
   "zhRef": "民數記 21:9",
   "enRef": "Numbers 21:9",
@@ -1017,6 +1329,14 @@ window.VERSES = {
   "en": "The children of Reuben built Heshbon, Elealeh, Kiriathaim, Nebo, and Baal Meon, (their names being changed), and Sibmah. They gave other names to the cities which they built.",
   "pt": "E os filhos de Rúben edificaram a Hesbom, e a Eleale, e a Quiriataim, E a Nebo, e a Baal-Meom, (mudados os nomes), e a Sibma: e puseram nomes às cidades que edificaram."
  },
+ "Num 32:42": {
+  "zhRef": "民數記 32:42",
+  "enRef": "Numbers 32:42",
+  "ptRef": "Números 32:42",
+  "zh": "挪巴去佔了基納和基納的鄉村，就按自己的名稱基納為挪巴。",
+  "en": "Nobah went and took Kenath, and its villages, and called it Nobah, after his own name.",
+  "pt": "Também Noba foi e tomou a Quenate e suas aldeias, e chamou-lhe Noba, conforme seu nome."
+ },
  "Num 32:6": {
   "zhRef": "民數記 32:6",
   "enRef": "Numbers 32:6",
@@ -1041,6 +1361,54 @@ window.VERSES = {
   "en": "They encamped by the Jordan, from Beth Jeshimoth even to Abel Shittim in the plains of Moab.",
   "pt": "Finalmente assentaram junto ao Jordão, desde Bete-Jesimote até Abel-Sitim, nos campos de Moabe."
  },
+ "Num 34:10": {
+  "zhRef": "民數記 34:10",
+  "enRef": "Numbers 34:10",
+  "ptRef": "Números 34:10",
+  "zh": "「你們要從哈薩‧以難劃到示番為東界。……」",
+  "en": "“‘You shall mark out your east border from Hazar Enan to Shepham.",
+  "pt": "E por termo ao oriente vos assinalareis desde Hazar-Enã até Sefã;"
+ },
+ "Num 34:8": {
+  "zhRef": "民數記 34:8",
+  "enRef": "Numbers 34:8",
+  "ptRef": "Números 34:8",
+  "zh": "從何珥山劃到哈馬口，通到西達達……",
+  "en": "From Mount Hor you shall mark out to the entrance of Hamath; and the border shall pass by Zedad.",
+  "pt": "Do monte de Hor assinalareis à entrada de Hamate, e serão as saídas daquele termo a Zedade;"
+ },
+ "Num 34:9": {
+  "zhRef": "民數記 34:9",
+  "enRef": "Numbers 34:9",
+  "ptRef": "Números 34:9",
+  "zh": "又通到西斐崙，直到哈薩‧以難。這要作你們的北界。",
+  "en": "Then the border shall go to Ziphron, and it shall end at Hazar Enan. This shall be your north border.",
+  "pt": "E sairá este termo a Zifrom, e serão seus limites em Hazar-Enã: este vos será o termo do norte."
+ },
+ "Ps 133:3": {
+  "zhRef": "詩篇 133:3",
+  "enRef": "Psalms 133:3",
+  "ptRef": "Salmos 133:3",
+  "zh": "又好比黑門的甘露降在錫安山；因為在那裡有耶和華所命定的福，就是永遠的生命。",
+  "en": "like the dew of Hermon, that comes down on the hills of Zion: for there Yahweh gives the blessing, even life forever more.",
+  "pt": "É como o orvalho de Hermom, que desce sobre os montes de Sião; porque ali o SENHOR ordenou a bênção e a vida para sempre."
+ },
+ "Ps 48:2": {
+  "zhRef": "詩篇 48:2",
+  "enRef": "Psalms 48:2",
+  "ptRef": "Salmos 48:2",
+  "zh": "錫安山─大君王的城，在北面居高華美，為全地所喜悅。",
+  "en": "Beautiful in elevation, the joy of the whole earth, is Mount Zion, on the north sides, the city of the great King.",
+  "pt": "Belo de se ver e alegria de toda a terra é o monte de Sião, nas terras do norte; a cidade do grande Rei."
+ },
+ "Ps 68:15": {
+  "zhRef": "詩篇 68:15",
+  "enRef": "Psalms 68:15",
+  "ptRef": "Salmos 68:15",
+  "zh": "巴珊山是　神的山；巴珊山是多峰多嶺的山。",
+  "en": "The mountains of Bashan are majestic mountains. The mountains of Bashan are rugged.",
+  "pt": "O monte de Deus é como o monte de Basã; é um monte bem alto, como o monte de Basã."
+ },
  "Ruth 1:1": {
   "zhRef": "路得記 1:1",
   "enRef": "Ruth 1:1",
@@ -1057,6 +1425,14 @@ window.VERSES = {
   "en": "Ruth said, “Don’t entreat me to leave you, and to return from following after you, for where you go, I will go; and where you lodge, I will lodge; your people shall be my people, and your God my God;",
   "pt": "E Rute respondeu: Não me rogues que te deixe, e que me aparte de ti: porque de onde quer que tu fores, irei eu; e de onde quer que viveres, viverei. Teu povo será meu povo, e teu Deus meu Deus."
  },
+ "Song 6:11": {
+  "zhRef": "雅歌 6:11",
+  "enRef": "Song of Songs 6:11",
+  "ptRef": "Cânticos 6:11",
+  "zh": "我下入核桃園，要看谷中青綠的植物，要看葡萄發芽沒有，石榴開花沒有。",
+  "en": "I went down into the nut tree grove, to see the green plants of the valley, to see whether the vine budded, and the pomegranates were in flower.",
+  "pt": "Desci ao jardim das nogueiras, para ver os frutos do vale; para ver se as videiras estavam floridas, e se as romãzeiras brotavam."
+ },
  "Song 7:4": {
   "zhRef": "雅歌 7:4",
   "enRef": "Song of Songs 7:4",
@@ -1064,6 +1440,14 @@ window.VERSES = {
   "zh": "你的頸項如象牙臺；你的眼目像希實本、巴特‧拉併門旁的水池；你的鼻子彷彿朝大馬士革的黎巴嫩塔。",
   "en": "Your neck is like an ivory tower. Your eyes are like the pools in Heshbon by the gate of Bathrabbim. Your nose is like the tower of Lebanon which looks toward Damascus.",
   "pt": "Teu pescoço é como uma torre de marfim; teus olhos são como os tanques de peixes de Hesbom, junto à porta de Bate-Rabim. Teu nariz é como a torre do Líbano, que está de frente a Damasco."
+ },
+ "Zech 9:1": {
+  "zhRef": "撒迦利亞書 9:1",
+  "enRef": "Zechariah 9:1",
+  "ptRef": "Zacarias 9:1",
+  "zh": "耶和華的默示應驗在哈得拉地大馬士革─世人和以色列各支派的眼目都仰望耶和華─",
+  "en": "An oracle. Yahweh’s word is against the land of Hadrach, and will rest upon Damascus; for the eye of man and of all the tribes of Israel is toward Yahweh;",
+  "pt": "Revelação da palavra do SENHOR contra terra de Hadraque e de Damasco, seu repouso; porque os olhos da humanidade e de todas as tribos de Israel estão voltados ao SENHOR."
  }
 };
 window.PHOTOS = {
@@ -1234,5 +1618,131 @@ window.PHOTOS = {
   "artist": "Ben Churcher, Pella Project, University of Sydney, Australia",
   "license": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Byzantine_Basilica.jpg"
+ },
+ "argob": {
+  "src": "img/argob.jpg",
+  "artist": "Anas Qtiesh",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lajat,_Syria2.jpg"
+ },
+ "kenath": {
+  "src": "img/kenath.jpg",
+  "artist": "Odilia",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Qanawat_SYRIE_027.jpg"
+ },
+ "salecah": {
+  "src": "img/salecah.jpg",
+  "artist": "Tammam Narsh",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salkhad.jpg"
+ },
+ "mountbashan": {
+  "src": "img/mountbashan.jpg",
+  "artist": "KFZI310 at English Wikipedia",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Tell_Qeni.jpg"
+ },
+ "bosra": {
+  "src": "img/bosra.jpg",
+  "artist": "Dosseman",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bosra_theatre_cavea_0675.jpg"
+ },
+ "damascus": {
+  "src": "img/damascus.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bab_Sharqi,_Damascus.jpg"
+ },
+ "straightst": {
+  "src": "img/straightst.jpg",
+  "artist": "Detroit Photographic Company",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Street-called-Straight-Detroit.jpeg"
+ },
+ "ananias": {
+  "src": "img/ananias.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:House_of_Saint_Ananias.jpg"
+ },
+ "paulwindow": {
+  "src": "img/paulwindow.jpg",
+  "artist": "Heretiq",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Damascus-Bab_Kisan.jpg"
+ },
+ "abana": {
+  "src": "img/abana.jpg",
+  "artist": "Shadi Hijazi",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Barada_river_in_Damascus_(April_2009).jpg"
+ },
+ "hermon": {
+  "src": "img/hermon.jpg",
+  "artist": "Almog",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Hermonsnow.jpg"
+ },
+ "johnhead": {
+  "src": "img/johnhead.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque,_Damascus.jpg"
+ },
+ "abilene": {
+  "src": "img/abilene.jpg",
+  "artist": "Jenny Bergensten",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Fotografi_fr%C3%A5n_Syria_-_Hallwylska_museet_-_104291.tiff"
+ },
+ "hamath": {
+  "src": "img/hamath.jpg",
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Norias_of_Hama,_Orontes_River,_Hama,_Syria.jpg"
+ },
+ "tahtim": {
+  "src": "img/tahtim.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Egypt_Abou_Simbel6.jpg"
+ },
+ "tadmor": {
+  "src": "img/tadmor.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palmyra_03.jpg"
+ },
+ "gozan": {
+  "src": "img/gozan.jpg",
+  "artist": "Bertramz",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TellHalaf,NE-palace1.jpg"
+ },
+ "rezeph": {
+  "src": "img/rezeph.jpg",
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Resafa,_Sergiopolis,_Panoramic_view_2,_Syria.jpg"
+ },
+ "betheden": {
+  "src": "img/betheden.jpg",
+  "artist": "David George Hogarth",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Tell_Ahmar_Across_Euphrates._Accidents_of_an_antiquary%27s_life._1910.jpg"
+ },
+ "zaphon": {
+  "src": "img/zaphon.jpg",
+  "artist": "عمرو بن كلثوم",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D8%A3%D9%82%D8%B1%D8%B9_%D8%AE%D9%84%D9%81_%D9%83%D8%B3%D8%A8.JPG"
+ },
+ "arvad": {
+  "src": "img/arvad.jpg",
+  "artist": "NASA",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruad_large.jpg"
  }
 };

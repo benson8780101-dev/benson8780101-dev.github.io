@@ -120,7 +120,34 @@ const T = {
   certAnon: { zh: "一位旅人", en: "A Traveler" },
   certBody: { zh: "走完了約旦聖經足跡主線九章，從北部的基列山地一路走到紅海邊，獲得稱號", en: "has walked all nine chapters of the Jordan Bible Trail, from the hills of Gilead in the north to the shore of the Red Sea, and earned the title" },
   certStats: { zh: "印章 {a} / {b} ・ 問答 ⭐ {c} / {b}", en: "Stamps {a} / {b} · Quiz ⭐ {c} / {b}" },
-  certDates: { zh: "{d1} 啟程 ・ {d2} 完成", en: "Began {d1} · Completed {d2}" }
+  certDates: { zh: "{d1} 啟程 ・ {d2} 完成", en: "Began {d1} · Completed {d2}" },
+  // 鄰國篇：敘利亞（2026-12-30）
+  sySection: { zh: "🌍 鄰國篇：敘利亞", en: "🌍 Neighbors: Syria" },
+  syIntro: { zh: "聖經的故事沒有停在約旦的邊界。這一區由南往北走敘利亞：巴珊之地、大馬士革、奧龍特河谷，一直到幼發拉底河。很多站跟約旦的站在故事上接得起來，看到「🔗 故事接續」可以點過去。這一區不算進約旦的稱號和證書，有自己的證書。", en: "The Bible's stories don't stop at Jordan's border. This section walks Syria from south to north: the land of Bashan, Damascus, the Orontes valley and on to the Euphrates. Many sites continue stories from Jordan—tap \"🔗 The Story Continues\" to jump across. This section doesn't count toward the Jordan ranks and certificate; it has its own certificate." },
+  sySafety: { zh: "⚠️ 安全提醒（2026 年 12 月）：許多國家的外交部對敘利亞仍有最高等級或很高的旅遊警示，不少國家（包括台灣）在當地沒有使館可以協助你。出發前一定要查自己國家外交部的最新警示、評估風險，並請當地有經驗的旅行社或嚮導同行。\n經文和故事在家就能讀；只有蓋章才需要人到現場。這個 App 不鼓勵任何人冒險，各地狀況隨時會變，以最新官方資訊為準。", en: "⚠️ Safety note (December 2026): Many governments still have their highest or very high travel warnings for Syria, and many countries have no embassy there to help you. Before going, always check your own foreign ministry's latest advice, weigh the risks, and travel with an experienced local agency or guide.\nYou can read the scripture and stories at home; only stamps require being on site. This app does not encourage anyone to take risks. Conditions change quickly—always follow the latest official information." },
+  sySafetyShort: { zh: "⚠️ 出發前先查自己國家外交部對敘利亞的最新旅遊警示，請當地有經驗的嚮導同行。", en: "⚠️ Before going, check your own foreign ministry's latest travel advice for Syria, and travel with an experienced local guide." },
+  syChapter: { zh: "敘利亞 第 {n} 章", en: "Syria · Chapter {n}" },
+  linksTitle: { zh: "🔗 故事接續", en: "🔗 The Story Continues" },
+  // 選國家畫面、敘利亞安全提醒畫面（2026-12-30）
+  pickTitle: { zh: "你要去哪個國家？", en: "Where are you headed?" },
+  pickHelp: { zh: "選好之後，關卡、地圖和護照都只顯示這個國家。之後隨時可以按右上角的「🌍」換國家，蓋過的印章都會留著。", en: "Once you choose, the chapters, map and passport show only that country. You can switch any time with the 🌍 button at the top right—your stamps stay." },
+  nameJo: { zh: "約旦", en: "Jordan" },
+  nameSy: { zh: "敘利亞", en: "Syria" },
+  pickJoDesc: { zh: "{c} 章、{n} 個聖經地點：尼波山、耶穌受洗的地方、基列山地……", en: "{c} chapters, {n} biblical sites: Mount Nebo, the place where Jesus was baptized, the hills of Gilead…" },
+  pickSyDesc: { zh: "巴珊之地、大馬士革古城、保羅遇見耶穌的路……", en: "The land of Bashan, old Damascus, the road where Paul met Jesus…" },
+  pickSyWarn: { zh: "⚠️ 多數國家目前對敘利亞有旅遊警示", en: "⚠️ Most countries currently have travel warnings for Syria" },
+  switchCountry: { zh: "換國家", en: "Switch country" },
+  syGateTitle: { zh: "⚠️ 進入敘利亞之前，請先讀完", en: "⚠️ Before entering Syria, please read this" },
+  syGateNote: { zh: "每次進入敘利亞篇，都會先出現這個提醒。", en: "You'll see this reminder every time you enter the Syria section." },
+  syGateOk: { zh: "我了解，進入敘利亞", en: "I understand—go to Syria" },
+  syGateBack: { zh: "回約旦", en: "Back to Jordan" },
+  countryNow: { zh: "現在顯示：{c}", en: "Now showing: {c}" },
+  syStamps: { zh: "敘利亞篇的印章", en: "Syria Stamps" },
+  syCertTitle: { zh: "🏅 破關紀念證書・敘利亞篇", en: "🏅 Certificate of Completion · Syria" },
+  syCertHow: { zh: "敘利亞的「必去」站都在大馬士革和約旦往大馬士革的路上，全部蓋完就能領取敘利亞篇證書；全部 {n} 個地點（含北邊、東邊較遠的兩章）都蓋完，證書會變成金色版。", en: "Syria's must-see stops are all in Damascus or on the road there from Jordan. Stamp them all to earn the Syria certificate; stamp all {n} sites (including the two farther chapters to the north and east) and it becomes the gold edition." },
+  syCertReady: { zh: "🎉 恭喜！敘利亞的必去站都蓋完了，可以領取證書了。", en: "🎉 Congratulations! You've stamped every must-see stop in Syria—your certificate is ready." },
+  syCertHeading: { zh: "敘利亞篇 破關紀念證書", en: "Syria Certificate of Completion" },
+  syCertBody: { zh: "走過了聖經足跡鄰國篇：敘利亞，從巴珊之地一路走進大馬士革古城，獲得稱號", en: "has walked the Bible Trail's Syria section, from the land of Bashan into the old city of Damascus, and earned the title" }
 };
 
 // 巴西葡萄牙文介面文字（跟上面 T 的 key 一一對應；T 新增文字時這裡也要加）
@@ -215,7 +242,32 @@ const T_PT = {
   certAnon: "Um Viajante",
   certBody: "percorreu os nove capítulos da Trilha Bíblica da Jordânia, das colinas de Gileade, no norte, até a beira do mar Vermelho, e conquistou o título",
   certStats: "Carimbos {a} / {b} · Quiz ⭐ {c} / {b}",
-  certDates: "Início {d1} · Conclusão {d2}"
+  certDates: "Início {d1} · Conclusão {d2}",
+  sySection: "🌍 Países Vizinhos: Síria",
+  syIntro: "As histórias da Bíblia não param na fronteira da Jordânia. Esta seção percorre a Síria de sul a norte: a terra de Basã, Damasco, o vale do Orontes e até o Eufrates. Muitos lugares continuam histórias da Jordânia — toque em \"🔗 A História Continua\" para ir até lá. Esta seção não conta para os títulos e o certificado da Jordânia; ela tem o seu próprio certificado.",
+  sySafety: "⚠️ Aviso de segurança (dezembro de 2026): muitos governos ainda mantêm alertas de viagem máximos ou muito altos para a Síria, e muitos países não têm embaixada lá para ajudar você. Antes de ir, consulte sempre os alertas mais recentes do Itamaraty ou do ministério das relações exteriores do seu país, avalie os riscos e viaje com uma agência ou um guia local experiente.\nAs passagens e as histórias podem ser lidas em casa; só os carimbos exigem estar no local. Este aplicativo não incentiva ninguém a correr riscos. A situação muda rápido — siga sempre as informações oficiais mais recentes.",
+  sySafetyShort: "⚠️ Antes de ir, consulte os alertas de viagem mais recentes do seu país para a Síria e viaje com um guia local experiente.",
+  syChapter: "Síria · Capítulo {n}",
+  linksTitle: "🔗 A História Continua",
+  pickTitle: "Para onde você vai?",
+  pickHelp: "Depois de escolher, os capítulos, o mapa e o passaporte mostram só esse país. Você pode trocar a qualquer momento pelo botão 🌍 no canto superior direito — seus carimbos ficam guardados.",
+  nameJo: "Jordânia",
+  nameSy: "Síria",
+  pickJoDesc: "{c} capítulos, {n} lugares bíblicos: o monte Nebo, o lugar onde Jesus foi batizado, as montanhas de Gileade…",
+  pickSyDesc: "A terra de Basã, a Damasco antiga, a estrada onde Paulo encontrou Jesus…",
+  pickSyWarn: "⚠️ A maioria dos países tem alertas de viagem para a Síria no momento",
+  switchCountry: "Trocar de país",
+  syGateTitle: "⚠️ Antes de entrar na Síria, leia isto",
+  syGateNote: "Este aviso aparece toda vez que você entra na seção da Síria.",
+  syGateOk: "Entendi — ir para a Síria",
+  syGateBack: "Voltar à Jordânia",
+  countryNow: "Mostrando agora: {c}",
+  syStamps: "Carimbos da Síria",
+  syCertTitle: "🏅 Certificado de Conclusão · Síria",
+  syCertHow: "As paradas obrigatórias da Síria ficam todas em Damasco ou na estrada da Jordânia até lá. Carimbe todas para ganhar o certificado da Síria; carimbe todos os {n} lugares (incluindo os dois capítulos mais distantes, ao norte e a leste) e ele vira a edição dourada.",
+  syCertReady: "🎉 Parabéns! Você carimbou todas as paradas obrigatórias da Síria — seu certificado está pronto.",
+  syCertHeading: "Certificado de Conclusão · Síria",
+  syCertBody: "percorreu a seção Síria da Trilha Bíblica, da terra de Basã até a cidade velha de Damasco, e conquistou o título"
 };
 for (const [k, v] of Object.entries(T_PT)) if (T[k]) T[k].pt = v;
 
@@ -229,7 +281,8 @@ function mergePortuguese() {
   }
   for (const [id, s] of Object.entries(STATIONS)) {
     const p = PT.stations[id];
-    if (!p) { console.warn("[BibleTrail] 缺少葡萄牙文：" + id); continue; }
+    // 鄰國篇的葡文直接寫在 data-sy.js 每段文字裡（{ zh, en, pt }），不用合併
+    if (!p) { if (!s.region) console.warn("[BibleTrail] 缺少葡萄牙文：" + id); continue; }
     for (const k of ["name", "place", "story", "reflect", "mission", "howto"]) s[k].pt = p[k];
     s.quiz.q.pt = p.quiz.q;
     s.quiz.options.forEach((o, i) => { o.pt = p.quiz.options[i]; });
@@ -342,7 +395,8 @@ function loadLang() {
   const two = nav.slice(0, 2);
   return LANGS.includes(two) ? two : "en";
 }
-function emptyState() { return { stamps: {}, stars: {}, notes: {} }; }
+// country：使用者選的國家（"jo" 約旦／"sy" 敘利亞）；null＝還沒選，打開時先出現選國家畫面
+function emptyState() { return { stamps: {}, stars: {}, notes: {}, country: null }; }
 function loadState() {
   try {
     const raw = localStorage.getItem(STORE_KEY);
@@ -361,6 +415,7 @@ function saveState() {
 function sanitize(obj) {
   if (!obj || typeof obj !== "object") return null;
   const out = emptyState();
+  if (obj.country === "jo" || obj.country === "sy") out.country = obj.country;
   const stamps = obj.stamps && typeof obj.stamps === "object" ? obj.stamps : {};
   const stars = obj.stars && typeof obj.stars === "object" ? obj.stars : {};
   const notes = obj.notes && typeof obj.notes === "object" ? obj.notes : {};
@@ -377,8 +432,16 @@ let state = loadState();
 
 // ---------- 進度計算 ----------
 const stationIds = () => Object.keys(STATIONS);
-const stampCount = () => Object.keys(state.stamps).length;
-const starCount = () => Object.keys(state.stars).length;
+// 鄰國篇（章節有 region，例如 "sy"＝敘利亞）是另外一區：不算進約旦的稱號、印章數和證書
+const regionOf = (id) => { const ch = chapterOf(id); return (ch && ch.region) || "jo"; };
+const jordanIds = () => stationIds().filter((id) => regionOf(id) === "jo");
+const syChapters = () => CHAPTERS.filter((c) => c.region === "sy");
+const syIds = () => syChapters().flatMap((c) => c.required.concat(c.bonus));
+// 現在顯示哪個國家（還沒選時先當約旦，畫面後面照樣畫好，上面蓋著選國家畫面）
+const country = () => (state.country === "sy" && syIds().length ? "sy" : "jo");
+const countryName = (c) => t(c === "sy" ? "nameSy" : "nameJo");
+const stampCount = () => jordanIds().filter((id) => state.stamps[id]).length;
+const starCount = () => jordanIds().filter((id) => state.stars[id]).length;
 function rankFor(n) {
   let r = TITLES[0];
   for (const x of TITLES) if (x.all ? mainStationIds().every((id) => state.stamps[id]) : n >= x.min) r = x;
@@ -386,15 +449,16 @@ function rankFor(n) {
 }
 const introVars = () => ({ c: mainChapters().length, n: mainStationIds().length });
 function chapterStatus(ch) {
-  const passed = ch.required.every((id) => state.stamps[id]);
-  const gold = passed && ch.bonus.every((id) => state.stamps[id]);
   const all = ch.required.concat(ch.bonus);
+  // 沒有必去站的章（敘利亞離大馬士革遠的章，2026-12-30）：全部蓋完才算過關，也就是直接金色
+  const passed = ch.required.length ? ch.required.every((id) => state.stamps[id]) : all.every((id) => state.stamps[id]);
+  const gold = passed && ch.bonus.every((id) => state.stamps[id]);
   return { passed, gold, done: all.filter((id) => state.stamps[id]).length, total: all.length };
 }
 // 主線＝不是支線的章節；破關證書、最高稱號只算主線
-const mainChapters = () => CHAPTERS.filter((c) => !c.side);
+const mainChapters = () => CHAPTERS.filter((c) => !c.side && !c.region);
 const mainStationIds = () => mainChapters().flatMap((c) => c.required.concat(c.bonus));
-const chapterLabel = (ch) => (ch.side ? t("sideChapter") : t("chapter", { n: ch.no }));
+const chapterLabel = (ch) => (ch.region === "sy" ? t("syChapter", { n: ch.no }) : ch.side ? t("sideChapter") : t("chapter", { n: ch.no }));
 function chapterOf(id) { return CHAPTERS.find((c) => c.required.includes(id) || c.bonus.includes(id)); }
 function isRequired(id) { return CHAPTERS.some((c) => c.required.includes(id)); }
 
@@ -420,7 +484,7 @@ function stamp(id, manual) {
   const msgs = [t("stampToast", { s: pick(STATIONS[id].name) })];
   if (ch) {
     const after = chapterStatus(ch);
-    if (after.passed && !before.passed) msgs.push(t("chapterPassed", { c: chapterLabel(ch), b: ch.badge }));
+    if (after.passed && !before.passed && ch.required.length) msgs.push(t("chapterPassed", { c: chapterLabel(ch), b: ch.badge }));
     if (after.gold && !before.gold) msgs.push(t("chapterGold", { c: chapterLabel(ch) }));
   }
   const rankAfter = rankFor(stampCount());
@@ -435,7 +499,11 @@ function renderTop() {
   document.documentElement.dir = LANG_INFO[lang].rtl ? "rtl" : "ltr";
   document.getElementById("langSel").value = lang;
   document.querySelectorAll("[data-t]").forEach((n) => { n.textContent = t(n.dataset.t); });
-  document.getElementById("rank").textContent = t("rankPrefix") + pick(rankFor(stampCount())) + " · " + t("stampsOf", { a: stampCount(), b: stationIds().length });
+  document.getElementById("rank").textContent = country() === "sy"
+    ? t("sySection") + " · " + t("stampsOf", { a: syIds().filter((id) => state.stamps[id]).length, b: syIds().length })
+    : t("rankPrefix") + pick(rankFor(stampCount())) + " · " + t("stampsOf", { a: stampCount(), b: jordanIds().length });
+  const cb = document.getElementById("countryBtn");
+  if (cb) { cb.hidden = !syIds().length; cb.textContent = "🌍 " + countryName(country()); cb.title = t("switchCountry"); cb.setAttribute("aria-label", t("switchCountry") + "：" + countryName(country())); }
 }
 
 // ---------- 畫面：關卡 ----------
@@ -452,12 +520,21 @@ function renderChapters() {
   const v = document.getElementById("view-chapters");
   v.replaceChildren();
   if (!introSeen) v.append(introBox());
+  if (!storageOk) v.append(el("div", { class: "notice" }, t("storageOff")));
+  // 只顯示選的國家（2026-12-30 改；原本敘利亞收合在約旦下面）。敘利亞最上面一定有安全提醒
+  if (country() === "sy") {
+    v.append(el("div", { class: "card sy" }, el("h2", null, t("sySection")), el("p", null, t("syIntro"))),
+      el("div", { class: "notice danger" }, textBlock(t("sySafety"))));
+    for (const ch of syChapters()) v.append(chapterCard(ch));
+    return;
+  }
   v.append(homeCard());
   if (window.ITINERARIES) v.append(tripsCard());
-  if (!storageOk) v.append(el("div", { class: "notice" }, t("storageOff")));
-  for (const ch of CHAPTERS) {
+  for (const ch of CHAPTERS.filter((c) => !c.region)) v.append(chapterCard(ch));
+}
+function chapterCard(ch) {
     const st = chapterStatus(ch);
-    v.append(el("article", { class: "card" + (ch.side ? " side" : "") },
+    return el("article", { class: "card" + (ch.side ? " side" : "") + (ch.region ? " sy" : "") },
       el("div", { class: "chapter-head" },
         el("div", { class: "badge" + (st.gold ? " gold" : st.passed ? " earned" : ""), "aria-hidden": "true" }, ch.badge),
         el("div", null,
@@ -466,14 +543,14 @@ function renderChapters() {
           el("div", { class: "muted" }, st.gold ? t("goldDone") : st.passed ? t("passed") : t("notPassed"))
         )
       ),
+      ch.region ? el("p", { class: "warn" }, t("sySafetyShort")) : null,
       el("p", null, pick(ch.intro)),
       ch.side ? el("p", { class: "muted" }, t("sideNote")) : null,
       el("div", { class: "progress", role: "progressbar", "aria-valuenow": st.done, "aria-valuemax": st.total },
         el("i", { style: `width:${Math.round((st.done / st.total) * 100)}%` })),
       el("ul", { class: "stop-list" }, ch.required.map(stopRow), ch.bonus.map(stopRow)),
       ch.food ? foodBox(ch.food) : null
-    ));
-  }
+    );
 }
 
 // 每章的「聖經餐桌」：這一章可以吃到的聖經食物
@@ -491,7 +568,7 @@ function foodBox(food) {
 
 // 「在家先拿」：隱藏關卡不用到現場，放在關卡分頁最上面，讓人出發前就有進度
 function homeCard() {
-  const ids = stationIds().filter((id) => STATIONS[id].hidden);
+  const ids = jordanIds().filter((id) => STATIONS[id].hidden);
   const done = ids.filter((id) => state.stamps[id]).length;
   return el("div", { class: "card home" },
     el("h2", null, t("homeTitle", { n: ids.length })),
@@ -522,42 +599,59 @@ function tripsCard() {
 function renderPassport() {
   const v = document.getElementById("view-passport");
   const r = rankFor(stampCount());
+  const badges = (chs) => el("div", { class: "card" },
+    el("h3", null, t("myBadges")),
+    el("div", { class: "row" }, chs.map((ch) => {
+      const st = chapterStatus(ch);
+      return el("div", { class: "row" },
+        el("div", { class: "badge" + (st.gold ? " gold" : st.passed ? " earned" : "") }, ch.badge),
+        el("div", null, el("b", null, chapterLabel(ch)), el("div", { class: "muted" }, pick(ch.title))));
+    })));
+  const backupCard = el("div", { class: "card" },
+    el("h3", null, t("backup")),
+    el("p", { class: "muted" }, t("backupHelp")),
+    storageOk ? null : el("p", { class: "warn" }, t("storageOff")),
+    el("div", { class: "row" },
+      el("button", { class: "btn small", type: "button", onclick: exportProgress }, t("exportBtn")),
+      el("label", { class: "btn small ghost" }, t("importBtn"),
+        el("input", { type: "file", accept: "application/json,.json", hidden: true, onchange: importProgress }))));
+  // 敘利亞：只放敘利亞的印章、證書、徽章（日記和備份兩國共用）
+  if (country() === "sy") {
+    v.replaceChildren(
+      el("div", { class: "card sy" },
+        el("h2", null, t("sySection")),
+        el("p", { class: "muted" }, t("stampsOf", { a: syIds().filter((id) => state.stamps[id]).length, b: syIds().length })),
+        el("div", { class: "progress" }, el("i", { style: `width:${Math.round((syIds().filter((id) => state.stamps[id]).length / syIds().length) * 100)}%` }))),
+      part("certCard", "sy"),
+      part("journalCard"),
+      badges(syChapters()),
+      el("div", { class: "card" }, el("h3", null, t("syStamps")), stampGrid(syIds())),
+      backupCard);
+    return;
+  }
   v.replaceChildren(
     el("div", { class: "card" },
       el("h2", null, pick(r)),
-      el("p", { class: "muted" }, t("stampsOf", { a: stampCount(), b: stationIds().length }), " · ", t("starsOf", { a: starCount(), b: stationIds().length })),
-      el("div", { class: "progress" }, el("i", { style: `width:${Math.round((stampCount() / stationIds().length) * 100)}%` }))
+      el("p", { class: "muted" }, t("stampsOf", { a: stampCount(), b: jordanIds().length }), " · ", t("starsOf", { a: starCount(), b: jordanIds().length })),
+      el("div", { class: "progress" }, el("i", { style: `width:${Math.round((stampCount() / jordanIds().length) * 100)}%` }))
     ),
-    part("certCard"),
+    part("certCard", "jo"),
     part("journalCard"),
-    el("div", { class: "card" },
-      el("h3", null, t("myBadges")),
-      el("div", { class: "row" }, CHAPTERS.map((ch) => {
-        const st = chapterStatus(ch);
-        return el("div", { class: "row" },
-          el("div", { class: "badge" + (st.gold ? " gold" : st.passed ? " earned" : "") }, ch.badge),
-          el("div", null, el("b", null, chapterLabel(ch)), el("div", { class: "muted" }, pick(ch.title))));
-      }))
-    ),
+    badges(CHAPTERS.filter((c) => !c.region)),
     el("div", { class: "card" },
       el("h3", null, t("myStamps")),
-      el("div", { class: "stamps" }, stationIds().map((id) => {
-        const s = state.stamps[id];
-        return el("button", { class: "stamp" + (s ? " done" : ""), type: "button", onclick: () => openStation(id) },
-          el("span", null, pick(STATIONS[id].name).split("（")[0].split(" (")[0],
-            s ? el("small", null, fmtDate(s.t) + (s.manual ? t("manualMark") : "")) : null));
-      }))
+      stampGrid(jordanIds())
     ),
-    el("div", { class: "card" },
-      el("h3", null, t("backup")),
-      el("p", { class: "muted" }, t("backupHelp")),
-      storageOk ? null : el("p", { class: "warn" }, t("storageOff")),
-      el("div", { class: "row" },
-        el("button", { class: "btn small", type: "button", onclick: exportProgress }, t("exportBtn")),
-        el("label", { class: "btn small ghost" }, t("importBtn"),
-          el("input", { type: "file", accept: "application/json,.json", hidden: true, onchange: importProgress })))
-    )
+    backupCard
   );
+}
+function stampGrid(ids) {
+  return el("div", { class: "stamps" }, ids.map((id) => {
+    const s = state.stamps[id];
+    return el("button", { class: "stamp" + (s ? " done" : ""), type: "button", onclick: () => openStation(id) },
+      el("span", null, pick(STATIONS[id].name).split("（")[0].split(" (")[0],
+        s ? el("small", null, fmtDate(s.t) + (s.manual ? t("manualMark") : "")) : null));
+  }));
 }
 function exportProgress() {
   const blob = new Blob([JSON.stringify({ app: "jordan-bible-trail", version: 1, ...state }, null, 1)], { type: "application/json" });
@@ -584,7 +678,7 @@ function importProgress(ev) {
     // 日記：手機上已經有的不蓋掉，只補上沒有的
     for (const [id, n] of Object.entries(clean.notes)) if (!state.notes[id]) state.notes[id] = n;
     saveState();
-    toast(t("importOk", { n: stampCount() }));
+    toast(t("importOk", { n: Object.keys(state.stamps).length }));
     refresh();
   }).catch((e) => { console.warn("[BibleTrail] 匯入失敗", e); toast(t("importBad")); });
 }
@@ -659,10 +753,12 @@ function openStation(id) {
         el("span", { class: "cert" }, isRequired(id) ? t("required") : t("bonus")),
         s.approx ? el("span", { class: "cert" }, t("approx")) : null,
         s.noFacilities ? el("span", { class: "cert warn" }, t("noFacilities")) : null),
+      regionOf(id) === "sy" ? el("p", { class: "notice danger" }, t("sySafetyShort")) : null,
       s.hidden ? null : el("div", { class: "row", style: "margin-top:10px" }, navButton(id, "btn small ghost")),
       checkinCard(id),
       el("div", { class: "card" }, el("h3", null, t("scripture")), s.verses.map(verseQuote)),
       el("div", { class: "card" }, el("h3", null, t("story")), el("p", null, pick(s.story))),
+      linksCard(id),
       el("div", { class: "card" }, el("h3", null, t("reflect")), el("p", null, pick(s.reflect)), part("noteBox", id)),
       el("div", { class: "card" }, el("h3", null, t("mission")), el("p", null, pick(s.mission))),
       quizCard(id),
@@ -674,6 +770,26 @@ function openStation(id) {
   sheet.hidden = false;
   sheet.scrollTop = 0;
   sheet.dataset.id = id;
+}
+// 故事接續：data-sy.js 的 STORY_LINKS 一筆連兩站（a ↔ b），兩邊的頁面都會出現按鈕
+function linksCard(id) {
+  const links = (window.STORY_LINKS || []).filter((l) => (l.a === id || l.b === id) && STATIONS[l.a] && STATIONS[l.b]);
+  if (!links.length) return null;
+  return el("div", { class: "card links" }, el("h3", null, t("linksTitle")), links.map((l) => {
+    const to = l.a === id ? l.b : l.a, ch = chapterOf(to);
+    return el("div", { class: "link-item" },
+      el("p", null, pick(l.note)),
+      el("button", { class: "btn small ghost", type: "button", onclick: () => goStation(to) },
+        "→ " + pick(STATIONS[to].name) + (ch ? "（" + chapterLabel(ch) + "）" : "")));
+  }));
+}
+// 打開另一個國家的站：先換國家；要進敘利亞一定先看安全提醒，按「回約旦」就留在原地
+function goStation(id) {
+  const to = regionOf(id);
+  if (to === country()) return openStation(id);
+  if (to === "sy") return showSyGate(() => { setCountry("sy"); openStation(id); }, () => {});
+  setCountry("jo");
+  openStation(id);
 }
 function closeStation() {
   const sheet = document.getElementById("sheet");
@@ -760,6 +876,8 @@ function quizCard(id) {
 
 // ---------- 地圖 ----------
 let map = null, markers = {}, meMarker = null;
+// 地圖只放選的國家的 Pin，框住那個國家（換國家時重放）
+const regionBounds = { jo: [], sy: [] };
 function initMap() {
   if (typeof L === "undefined") { document.getElementById("mapOffline").hidden = false; return; }
   map = L.map("map", { zoomControl: true }).setView([31.78, 35.68], 10);
@@ -767,19 +885,26 @@ function initMap() {
     maxZoom: 18,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
-  const bounds = [];
   for (const id of stationIds()) {
     const s = STATIONS[id];
     if (s.hidden) continue;
-    bounds.push([s.lat, s.lng]);
-    markers[id] = L.marker([s.lat, s.lng], { icon: pinIcon(id), title: pick(s.name) }).addTo(map);
+    regionBounds[regionOf(id)].push([s.lat, s.lng]);
+    markers[id] = L.marker([s.lat, s.lng], { icon: pinIcon(id), title: pick(s.name) });
     markers[id].bindPopup(() => popupFor(id));
   }
-  map.fitBounds(bounds, { padding: [30, 30] });
+  showCountryOnMap();
+}
+function showCountryOnMap() {
+  if (!map) return;
+  const c = country();
+  for (const [id, m] of Object.entries(markers)) {
+    if (regionOf(id) === c) m.addTo(map); else m.remove();
+  }
+  if (regionBounds[c].length) map.fitBounds(regionBounds[c], { padding: [30, 30] });
 }
 function pinIcon(id) {
   const ch = chapterOf(id);
-  const cls = "pin" + (state.stamps[id] ? " done" : isRequired(id) ? " req" : "");
+  const cls = "pin" + (regionOf(id) === "sy" ? " sy" : "") + (state.stamps[id] ? " done" : isRequired(id) ? " req" : "");
   const label = state.stamps[id] ? "✓" : ch ? (ch.side ? "+" : String(ch.no)) : "";
   return L.divIcon({ className: "", html: `<div class="${cls}"><span>${label}</span></div>`, iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
 }
@@ -847,6 +972,68 @@ function introBox() {
     } }, t("gotIt")));
 }
 
+// ---------- 選國家畫面、敘利亞安全提醒畫面（2026-12-30） ----------
+// 第一次打開（還沒選國家）一定先選；之後按右上角「🌍」隨時換。
+// 要進敘利亞（從選國家、或從「故事接續」跳過去）一定先看安全提醒，按「我了解」才進去。
+function gateLangSelect() {
+  const main = document.getElementById("langSel");
+  const sel = main.cloneNode(true);
+  sel.removeAttribute("id");
+  sel.value = lang;
+  sel.addEventListener("change", () => { main.value = sel.value; main.dispatchEvent(new Event("change")); });
+  return sel;
+}
+function openGate(kids) {
+  const g = document.getElementById("gate");
+  g.replaceChildren(el("div", { class: "gate-box" }, kids));
+  g.hidden = false;
+  g.scrollTop = 0;
+  const first = g.querySelector("button");
+  if (first) first.focus();
+}
+function closeGate() { const g = document.getElementById("gate"); g.hidden = true; g.replaceChildren(); g.dataset.kind = ""; }
+function showCountryPicker() {
+  const first = !state.country;
+  document.getElementById("gate").dataset.kind = "pick";
+  const card = (c, title, desc, warn) => el("button", { class: "country-card" + (c === "jo" ? " main" : " sy") + (state.country === c ? " on" : ""), type: "button",
+    onclick: () => {
+      if (c === "jo") { closeGate(); setCountry("jo"); return; }
+      showSyGate(() => setCountry("sy"), () => setCountry("jo"));
+    } },
+    el("b", null, title), el("span", null, desc), warn ? el("span", { class: "warn" }, warn) : null);
+  openGate([
+    el("div", { class: "gate-top" }, first ? null : el("button", { class: "close", type: "button", onclick: closeGate }, t("close")), gateLangSelect()),
+    el("h2", null, t("pickTitle")),
+    el("p", { class: "muted" }, t("pickHelp")),
+    card("jo", countryName("jo"), t("pickJoDesc", introVars())),
+    card("sy", t("sySection"), t("pickSyDesc"), t("pickSyWarn"))
+  ]);
+}
+let syGateCbs = [() => {}, () => {}];
+function showSyGate(onOk, onBack) {
+  syGateCbs = [onOk, onBack];
+  document.getElementById("gate").dataset.kind = "sy";
+  openGate([
+    el("div", { class: "gate-top" }, gateLangSelect()),
+    el("h2", null, t("syGateTitle")),
+    el("div", { class: "notice danger" }, textBlock(t("sySafety"))),
+    el("p", { class: "muted" }, t("syGateNote")),
+    el("div", { class: "gate-actions" },
+      el("button", { class: "btn", type: "button", onclick: () => { closeGate(); onOk(); } }, t("syGateOk")),
+      el("button", { class: "btn ghost", type: "button", onclick: () => { closeGate(); onBack(); } }, t("syGateBack")))
+  ]);
+}
+function setCountry(c) {
+  const changed = state.country !== c;
+  state.country = c;
+  saveState();
+  if (!changed) return;
+  closeStation();
+  showCountryOnMap();
+  refresh();
+  toast(t("countryNow", { c: countryName(c) }));
+}
+
 // ---------- 切換分頁、語言 ----------
 function switchView(name) {
   document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("on", b.dataset.view === name));
@@ -873,16 +1060,33 @@ document.getElementById("langSel").addEventListener("change", (e) => {
   if (!LANGS.includes(e.target.value)) return;
   const next = e.target.value;
   try { localStorage.setItem(LANG_KEY, next); } catch {}
-  loadPack(next).then(() => { lang = next; refresh(); });
+  loadPack(next).then(() => {
+    lang = next; refresh();
+    const g = document.getElementById("gate");
+    if (!g.hidden && g.dataset.kind === "pick") showCountryPicker();
+    else if (!g.hidden && g.dataset.kind === "sy") showSyGate(...syGateCbs);
+  });
 });
 document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => switchView(b.dataset.view)));
 document.getElementById("locateBtn").addEventListener("click", showMe);
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeStation(); });
+document.getElementById("countryBtn").addEventListener("click", showCountryPicker);
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "Escape") return;
+  const g = document.getElementById("gate");
+  // 選國家（第一次）和安全提醒不能按 Esc 跳過；換國家時可以按 Esc 取消
+  if (!g.hidden) { if (g.dataset.kind === "pick" && state.country) closeGate(); return; }
+  closeStation();
+});
 
 // ---------- 啟動 ----------
 initMap();
 // 語言包要先載好再畫畫面，不然會先閃一下英文
-loadPack(lang).then(refresh);
+loadPack(lang).then(() => {
+  refresh();
+  // 還沒選國家 → 先選；上次停在敘利亞 → 打開時也先看一次安全提醒（按「回約旦」就換回約旦）
+  if (!state.country) showCountryPicker();
+  else if (country() === "sy") showSyGate(() => {}, () => setCountry("jo"));
+});
 if (!introSeen) switchView("chapters");
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch((e) => console.warn("[BibleTrail] 離線功能沒開成", e));
