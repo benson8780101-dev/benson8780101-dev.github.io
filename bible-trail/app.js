@@ -5,6 +5,7 @@
 const STORE_KEY = "bibleTrail.v1";
 const LANG_KEY = "bibleTrail.lang";
 const INTRO_KEY = "bibleTrail.introSeen";
+const INTRO_SY_KEY = "bibleTrail.introSeenSy"; // 敘利亞的歡迎卡片另外記（2026-12-31）
 
 // ---------- 介面文字（中英一定要一起改） ----------
 const T = {
@@ -78,6 +79,11 @@ const T = {
   introBody: {
     zh: "主線共 {c} 章、{n} 個地點，從北部的基列山地一路走到紅海邊。\n・經文和故事隨時都能讀，適合出發前預習。\n・人到了現場，按「我到了，蓋章」，手機用 GPS 確認位置後幫你蓋章。\n・標「隱藏」的關卡位置不確定，不用到現場，答對問答就解鎖。\n・去完一章的「必去」站就過關；全部去完，徽章會變金色。\n・「支線」是額外的路線，想走再走，不影響破關證書。\n・九章的「必去」站都蓋完，可以在「護照」分頁領取破關紀念證書。\n・地圖要有網路；其他內容沒網路也能用。",
     en: "The main trail has {c} chapters and {n} sites, from the hills of Gilead in the north to the Red Sea.\n• Read the scripture and stories anytime—great for preparing before you go.\n• On site, tap \"I'm here — stamp it!\" and your phone's GPS confirms your location.\n• 'Hidden' levels have uncertain locations—no visit needed; answer the quiz to unlock them.\n• Visit a chapter's must-see stops to complete it; visit them all to earn a gold badge.\n• Side trails are optional extra routes and don't affect your certificate.\n• Complete the must-see stops of all nine chapters to claim your certificate in the Passport tab.\n• The map needs internet; everything else works offline."
+  },
+  introTitleSy: { zh: "歡迎來到鄰國篇：敘利亞！", en: "Welcome to Neighbors: Syria!" },
+  introBodySy: {
+    zh: "敘利亞共 {c} 章、{n} 個地點，以大馬士革為中心，從南部的巴珊往北走到奧龍特河谷和幼發拉底河。\n・經文和故事隨時都能讀，適合出發前預習。\n・人到了現場，按「我到了，蓋章」，手機用 GPS 確認位置後幫你蓋章。\n・標「隱藏」的關卡位置不確定，不用到現場，答對問答就解鎖。\n・「必去」站都在大馬士革一日來回的範圍內；全部蓋完，可以在「護照」分頁領取敘利亞的破關證書。\n・離大馬士革較遠的兩章沒有必去站，想去再去；全部去完，徽章和證書會變金色。\n・約旦和敘利亞的印章、證書分開算；按右上角「🌍」隨時換回約旦。\n・出發前請再查一次自己國家外交部的最新旅遊警示。\n・地圖要有網路；其他內容沒網路也能用。",
+    en: "Syria has {c} chapters and {n} sites. Damascus is the center: the trail runs from Bashan in the south up to the Orontes Valley and the Euphrates.\n• Read the scripture and stories anytime—great for preparing before you go.\n• On site, tap \"I'm here — stamp it!\" and your phone's GPS confirms your location.\n• 'Hidden' levels have uncertain locations—no need to go there; answer the quiz to unlock them.\n• All must-visit stops are within a day trip from Damascus; stamp them all to get your Syria certificate in the Passport tab.\n• The two chapters farther from Damascus have no must-visit stops—go if you like; visit everything to turn your badges and certificate gold.\n• Jordan and Syria keep separate stamps and certificates; tap \"🌍\" at the top right to switch back to Jordan anytime.\n• Before you go, check your own government's latest travel advice again.\n• The map needs internet; everything else works offline."
   },
   gotIt: { zh: "知道了，開始！", en: "Got it, let's go!" },
   locating: { zh: "正在找你的位置…", en: "Finding you…" },
@@ -201,6 +207,8 @@ const T_PT = {
   storageOff: "⚠️ Este navegador não consegue salvar dados (talvez esteja em modo anônimo); o progresso se perde ao fechar.",
   introTitle: "Bem-vindo à Trilha Bíblica da Jordânia!",
   introBody: "A trilha principal tem {c} capítulos e {n} lugares, das colinas de Gileade, no norte, até o mar Vermelho.\n• Leia as passagens e as histórias quando quiser — ótimo para se preparar antes da viagem.\n• No local, toque em \"Cheguei — carimbar!\" e o GPS do celular confirma onde você está.\n• As fases \"secretas\" têm localização incerta — não precisa ir até lá; responda o quiz para desbloqueá-las.\n• Visite as paradas obrigatórias de um capítulo para concluí-lo; visite todas para ganhar a medalha de ouro.\n• As trilhas extras são rotas opcionais e não afetam o certificado.\n• Conclua as paradas obrigatórias dos nove capítulos para pegar seu certificado na aba Passaporte.\n• O mapa precisa de internet; todo o resto funciona offline.",
+  introTitleSy: "Bem-vindo a Países Vizinhos: Síria!",
+  introBodySy: "A Síria tem {c} capítulos e {n} lugares. Damasco é o centro: a trilha vai de Basã, no sul, até o vale do Orontes e o Eufrates.\n• Leia as passagens e as histórias quando quiser — ótimo para se preparar antes da viagem.\n• No local, toque em \"Cheguei — carimbar!\" e o GPS do celular confirma onde você está.\n• As fases \"secretas\" têm localização incerta — não precisa ir até lá; responda o quiz para desbloqueá-las.\n• Todas as paradas obrigatórias ficam a um bate-volta de Damasco; carimbe todas para pegar o certificado da Síria na aba Passaporte.\n• Os dois capítulos mais distantes de Damasco não têm paradas obrigatórias — vá se quiser; visite tudo para deixar as medalhas e o certificado dourados.\n• Jordânia e Síria têm carimbos e certificados separados; toque em \"🌍\" no canto superior direito para voltar à Jordânia quando quiser.\n• Antes de viajar, confira de novo o alerta de viagem mais recente do seu país.\n• O mapa precisa de internet; todo o resto funciona offline.",
   gotIt: "Entendi, vamos lá!",
   locating: "Procurando você…",
   youAreHere: "Você está aqui",
@@ -447,7 +455,9 @@ function rankFor(n) {
   for (const x of TITLES) if (x.all ? mainStationIds().every((id) => state.stamps[id]) : n >= x.min) r = x;
   return r;
 }
-const introVars = () => ({ c: mainChapters().length, n: mainStationIds().length });
+const introVars = () => (country() === "sy" ? { c: syChapters().length, n: syIds().length } : { c: mainChapters().length, n: mainStationIds().length });
+// 歡迎卡片：約旦和敘利亞各一張（2026-12-31）
+const introKeys = () => (country() === "sy" ? ["introTitleSy", "introBodySy"] : ["introTitle", "introBody"]);
 function chapterStatus(ch) {
   const all = ch.required.concat(ch.bonus);
   // 沒有必去站的章（敘利亞離大馬士革遠的章，2026-12-30）：全部蓋完才算過關，也就是直接金色
@@ -519,7 +529,7 @@ function stopRow(id) {
 function renderChapters() {
   const v = document.getElementById("view-chapters");
   v.replaceChildren();
-  if (!introSeen) v.append(introBox());
+  if (!introDone()) v.append(introBox());
   if (!storageOk) v.append(el("div", { class: "notice" }, t("storageOff")));
   // 只顯示選的國家（2026-12-30 改；原本敘利亞收合在約旦下面）。敘利亞最上面一定有安全提醒
   if (country() === "sy") {
@@ -688,7 +698,7 @@ function renderAbout() {
   const v = document.getElementById("view-about");
   const link = (href, text) => el("a", { href, target: "_blank", rel: "noopener" }, text);
   v.replaceChildren(
-    el("div", { class: "card" }, el("h2", null, t("introTitle")), textBlock(t("introBody", introVars()))),
+    el("div", { class: "card" }, el("h2", null, t(introKeys()[0])), textBlock(t(introKeys()[1], introVars()))),
     el("div", { class: "card" },
       el("h2", null, tri({ zh: "可信度標記", en: "Certainty Labels", pt: "Grau de Certeza" })),
       el("ul", { class: "legend" }, ["certYes", "certLikely", "certTradition", "certArea", "certUnknown"].map((k) => el("li", null, t(k)))),
@@ -961,13 +971,16 @@ function toast(msg) {
 }
 
 // ---------- 第一次打開的說明（先講清楚 App 會怎麼運作） ----------
-let introSeen = false;
-try { introSeen = localStorage.getItem(INTRO_KEY) === "1"; } catch {}
+// 約旦、敘利亞各記一次：第一次換到敘利亞時，就算看過約旦那張，也會出現敘利亞這張。
+let introSeen = false, introSeenSy = false;
+try { introSeen = localStorage.getItem(INTRO_KEY) === "1"; introSeenSy = localStorage.getItem(INTRO_SY_KEY) === "1"; } catch {}
+const introDone = () => (country() === "sy" ? introSeenSy : introSeen);
 function introBox() {
-  return el("div", { class: "notice" }, el("p", null, el("b", null, t("introTitle"))), textBlock(t("introBody", introVars())),
+  const sy = country() === "sy";
+  return el("div", { class: "notice" }, el("p", null, el("b", null, t(introKeys()[0]))), textBlock(t(introKeys()[1], introVars())),
     el("button", { class: "btn small", type: "button", onclick: (e) => {
-      introSeen = true;
-      try { localStorage.setItem(INTRO_KEY, "1"); } catch {}
+      if (sy) introSeenSy = true; else introSeen = true;
+      try { localStorage.setItem(sy ? INTRO_SY_KEY : INTRO_KEY, "1"); } catch {}
       e.target.closest(".notice").remove();
     } }, t("gotIt")));
 }
@@ -1031,6 +1044,7 @@ function setCountry(c) {
   closeStation();
   showCountryOnMap();
   refresh();
+  if (!introDone()) switchView("chapters"); // 第一次換到這個國家：先看它的歡迎卡片
   toast(t("countryNow", { c: countryName(c) }));
 }
 
@@ -1087,7 +1101,7 @@ loadPack(lang).then(() => {
   if (!state.country) showCountryPicker();
   else if (country() === "sy") showSyGate(() => {}, () => setCountry("jo"));
 });
-if (!introSeen) switchView("chapters");
+if (!introDone()) switchView("chapters");
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch((e) => console.warn("[BibleTrail] 離線功能沒開成", e));
 }
